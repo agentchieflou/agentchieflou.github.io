@@ -2184,28 +2184,52 @@
   "heuristic": false,
   "scored_at": "2026-11-27T20:08:10.127882+00:00"
  },
- "7c41f45987dd09cd073c2108dabe6d82f58309e5": {
+ "15cc4084d18f521b420158f8a584d94516c24fe7": {
   "profile_version": "156a74411f2c",
-  "match_score": 75,
-  "confidence": 0.85,
-  "why": "This role aligns well with Michael's 4 years of experience and combines technical analytics with the requirements gathering skills he possesses. While the bottom of the pay range is below the threshold, the upper end meets his compensation goal.",
+  "match_score": 60,
+  "confidence": 0.8,
+  "why": "This role aligns with your engineering focus but is heavily centered on SAP-specific tooling rather than your core Python/Agentic architecture background. The compensation floor is risky, though the top end meets your requirements.",
   "seniority_fit": "target",
-  "role_family": "Business & Data Analytics",
+  "role_family": "Analytics & Data Engineering",
   "matched_skills": [
-   "SQL",
-   "Power BI",
-   "Requirements Gathering"
+   "Data Modeling"
   ],
   "missing_skills": [
-   "Tableau"
+   "SAP Analytics Cloud",
+   "SAP Datasphere"
   ],
   "resume_suggestions": [
-   "Emphasize experience with client-facing requirements gathering to lean into the 'Consultant' aspect of the role.",
-   "Highlight cloud analytics projects specifically involving GCP, AWS, or Azure."
+   "Highlight experience with enterprise data governance and dashboarding projects.",
+   "Emphasize scalable data pipeline work to bridge the gap toward the SAP-centric requirements."
   ],
-  "sector": "Consulting",
-  "prefilter": 0.5318,
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.5207,
   "heuristic": false,
-  "scored_at": "2026-11-28T19:02:45.926335+00:00"
+  "scored_at": "2026-11-29T19:28:30.848146+00:00"
+ },
+ "c9bb32c9cd3620e9e8d9c0073ebd4eb0d0d1b5ba": {
+  "profile_version": "156a74411f2c",
+  "match_score": 85,
+  "confidence": 0.9,
+  "why": "This is an excellent seniority match that leverages your experience with production data pipelines and automation at scale. It sits perfectly within your target compensation range and allows for leadership growth.",
+  "seniority_fit": "stretch",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Workflow Automation",
+   "REST API Development",
+   "CI/CD Pipelines",
+   "Data Modeling"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Emphasize your 'agentic architecture' work as a tool for creating 'AI-ready' analytics ecosystems.",
+   "Quantify your pipeline throughput and automation efficiency to align with the 'Lead' title requirements."
+  ],
+  "sector": "Fintech",
+  "prefilter": 0.5046,
+  "heuristic": false,
+  "scored_at": "2026-11-29T19:28:30.848146+00:00"
  }
 }
