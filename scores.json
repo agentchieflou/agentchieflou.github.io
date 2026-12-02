@@ -978,24 +978,6 @@
   "heuristic": false,
   "scored_at": "2026-10-06T17:21:27.544472+00:00"
  },
- "36e20a60ee16211ea6176848192dc5e18f7cee7c": {
-  "profile_version": "7ed3ad516c4f",
-  "match_score": 30,
-  "confidence": 0.8,
-  "why": "NYC/SF location violation.",
-  "seniority_fit": "stretch",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "SQL",
-   "Data Modeling"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.5085,
-  "heuristic": false,
-  "scored_at": "2026-10-04T15:54:31.744194+00:00"
- },
  "e0f2b97f5318dfcda2b31656553f62b3e3e6f5f8": {
   "profile_version": "156a74411f2c",
   "match_score": 85,
@@ -1677,28 +1659,6 @@
   "heuristic": false,
   "scored_at": "2026-11-17T19:58:19.620651+00:00"
  },
- "be8948aa538d484434414218e81d9a8ec6803516": {
-  "profile_version": "156a74411f2c",
-  "match_score": 65,
-  "confidence": 0.75,
-  "why": "This is a strong fit for Michael's analytical profile and SQL/Power BI expertise. However, it is more focused on client-facing solution engineering than his current backend-heavy architecture work.",
-  "seniority_fit": "target",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [
-   "SQL",
-   "Data Modeling",
-   "Requirements Gathering"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Add a section on technical pre-sales or consultative client engagements.",
-   "Emphasize business value generated from analytics dashboards."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.514,
-  "heuristic": false,
-  "scored_at": "2026-11-17T19:58:19.620651+00:00"
- },
  "a70c02ad24b666661124b734e541d02df99408a2": {
   "profile_version": "156a74411f2c",
   "match_score": 95,
@@ -1721,29 +1681,6 @@
   ],
   "sector": "AI/ML Infra",
   "prefilter": 0.506,
-  "heuristic": false,
-  "scored_at": "2026-11-17T19:58:19.620651+00:00"
- },
- "79326cf7cb1e102b314085707bcf01838319491c": {
-  "profile_version": "156a74411f2c",
-  "match_score": 65,
-  "confidence": 0.75,
-  "why": "Strong overlap with Michael's data visualization and business logic expertise. The regional constraint matches his requirements, and the technical scope fits his background in analytics.",
-  "seniority_fit": "target",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [
-   "SQL",
-   "Data Modeling",
-   "Power BI",
-   "Requirements Gathering"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Highlight experience in technical solution design for data platforms.",
-   "Translate complex data pipeline projects into high-level business impact statements."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5025,
   "heuristic": false,
   "scored_at": "2026-11-17T19:58:19.620651+00:00"
  },
@@ -2093,28 +2030,6 @@
   "heuristic": false,
   "scored_at": "2026-11-27T20:08:10.127882+00:00"
  },
- "e8eae8975e84c0dfc8ac1bb81f4f0d8bb88b65ca": {
-  "profile_version": "156a74411f2c",
-  "match_score": 85,
-  "confidence": 0.9,
-  "why": "This role aligns perfectly with Michael's experience in building data pipelines and analytics infrastructure. The salary range meets the compensation floor and the level is a natural step for a 4-year professional.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Data Modeling"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Highlight data pipeline orchestration and scalability projects.",
-   "Emphasize past work on enterprise reporting and customer insight metrics."
-  ],
-  "sector": "Consumer/E-commerce",
-  "prefilter": 0.5614,
-  "heuristic": false,
-  "scored_at": "2026-12-01T00:12:22.300881+00:00"
- },
  "20edaf7d0a4f164f2bc765cc10b4461d888376f4": {
   "profile_version": "156a74411f2c",
   "match_score": 40,
@@ -2134,29 +2049,6 @@
   ],
   "sector": "Healthcare",
   "prefilter": 0.5318,
-  "heuristic": false,
-  "scored_at": "2026-12-01T00:12:22.300881+00:00"
- },
- "2eae5c3e045a362a487aeec34ae4a37735745d3a": {
-  "profile_version": "156a74411f2c",
-  "match_score": 60,
-  "confidence": 0.8,
-  "why": "The technical scope is lighter than Michael's focus on engineering, leaning more into traditional BA tasks. However, it fits the seniority and salary criteria.",
-  "seniority_fit": "target",
-  "role_family": "Business & Data Analytics",
-  "matched_skills": [
-   "SQL",
-   "Requirements Gathering"
-  ],
-  "missing_skills": [
-   "Salesforce"
-  ],
-  "resume_suggestions": [
-   "Highlight experience with cross-functional stakeholder management.",
-   "Emphasize technical project documentation skills."
-  ],
-  "sector": "Healthcare",
-  "prefilter": 0.5201,
   "heuristic": false,
   "scored_at": "2026-12-01T00:12:22.300881+00:00"
  },
@@ -2184,46 +2076,95 @@
   "heuristic": false,
   "scored_at": "2026-12-01T00:12:22.300881+00:00"
  },
- "35bfcf9acc926fc1826f992ab81a227062b6a457": {
+ "5e53b1a4b1dd3f796b48ba76b7f64dd7d1251c0b": {
   "profile_version": "156a74411f2c",
-  "match_score": 75,
+  "match_score": 45,
   "confidence": 0.8,
-  "why": "This is a great 'Lead' opportunity in a high-growth field. It leverages Michael's background in analytics and business modeling within a customer-facing capacity.",
-  "seniority_fit": "stretch",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [
-   "SQL",
-   "Requirements Gathering",
-   "REST API Development"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Frame your technical skills as solutions to business problems.",
-   "Highlight experience with presenting quantitative analysis to non-technical stakeholders."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5144,
-  "heuristic": false,
-  "scored_at": "2026-12-01T00:12:22.300881+00:00"
- },
- "7afa7d824a9c22ec30b0df6eccda52db9f2b81b3": {
-  "profile_version": "156a74411f2c",
-  "match_score": 10,
-  "confidence": 0.95,
-  "why": "The compensation ($1,000) is drastically below the minimum threshold, making this an automatic rejection based on hard constraints.",
+  "why": "The role requires Power BI and SQL expertise aligned with your experience, but falls short of the $130k minimum compensation threshold.",
   "seniority_fit": "target",
   "role_family": "Business & Data Analytics",
   "matched_skills": [
-   "Requirements Gathering"
+   "SQL",
+   "Power BI"
   ],
   "missing_skills": [
-   "Medicare",
-   "Agile Product Owner"
+   "Tableau"
   ],
-  "resume_suggestions": [],
+  "resume_suggestions": [
+   "Highlight your requirements gathering process in your analytics projects."
+  ],
   "sector": "Consulting",
-  "prefilter": 0.5067,
+  "prefilter": 0.5273,
   "heuristic": false,
-  "scored_at": "2026-12-01T00:12:22.300881+00:00"
+  "scored_at": "2026-12-02T09:16:00.182563+00:00"
+ },
+ "7f86a2c3ee7e1d3ce8e78b7e00f4ecb2aa479321": {
+  "profile_version": "156a74411f2c",
+  "match_score": 75,
+  "confidence": 0.9,
+  "why": "Strong alignment with your background in scalable pipelines and data automation, fitting well with the Analytics Engineer profile.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL"
+  ],
+  "missing_skills": [
+   "Azure Data Factory",
+   "Databricks"
+  ],
+  "resume_suggestions": [
+   "Emphasize experience with cloud-based ETL pipelines.",
+   "Include mentions of data governance practices."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.526,
+  "heuristic": false,
+  "scored_at": "2026-12-02T09:16:00.182563+00:00"
+ },
+ "a23827d9ddeb7f9746b112af63f4b2a568a38ba8": {
+  "profile_version": "156a74411f2c",
+  "match_score": 85,
+  "confidence": 0.85,
+  "why": "This role perfectly bridges business analysis and technical project management, aligning with your career progression toward leadership in data/AI initiatives.",
+  "seniority_fit": "stretch",
+  "role_family": "Business & Data Analytics",
+  "matched_skills": [
+   "Requirements Gathering",
+   "SQL"
+  ],
+  "missing_skills": [
+   "Project Management methodology"
+  ],
+  "resume_suggestions": [
+   "Frame past data projects with a focus on stakeholder management.",
+   "Quantify results of automated business processes."
+  ],
+  "sector": "Consulting",
+  "prefilter": 0.5045,
+  "heuristic": false,
+  "scored_at": "2026-12-02T09:16:00.182563+00:00"
+ },
+ "7b3e4795b62aa493ea269e3eb96092ab708ac22b": {
+  "profile_version": "156a74411f2c",
+  "match_score": 40,
+  "confidence": 0.9,
+  "why": "While technically relevant, the role explicitly requires 6 years of experience, placing it slightly above your current tenure and making it a significant hurdle.",
+  "seniority_fit": "out-of-band",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "Workflow Automation"
+  ],
+  "missing_skills": [
+   "Cloud architecture (General)"
+  ],
+  "resume_suggestions": [
+   "Focus on highlighting senior-level architectural contributions to meet the 6-year experience expectation."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.4945,
+  "heuristic": false,
+  "scored_at": "2026-12-02T09:16:00.182563+00:00"
  }
 }
