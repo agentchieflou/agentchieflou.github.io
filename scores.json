@@ -172,26 +172,26 @@
   "scored_at": "2026-11-02T20:51:01.586870+00:00"
  },
  "5a58ec7efed0dc3be10a05aa69d5904817181f78": {
-  "profile_version": "c5530a45c8f8",
-  "match_score": 90,
-  "confidence": 0.9,
-  "why": "Direct fit for a Forward Deployed Engineer; leverages candidate's experience in building custom API-based solutions for real-world problems.",
+  "profile_version": "156a74411f2c",
+  "match_score": 45,
+  "confidence": 0.7,
+  "why": "Your work with agentic architectures and API development is a great fit, but this role is strictly based in Seattle, violating your remote-only constraint.",
   "seniority_fit": "target",
   "role_family": "AI & Machine Learning",
   "matched_skills": [
    "Python",
-   "API Development",
+   "REST API Development",
    "Agentic Architecture"
   ],
   "missing_skills": [],
   "resume_suggestions": [
-   "Showcase your experience acting as a technical partner to external stakeholders.",
-   "Emphasize the custom abstractions you've designed."
+   "None; candidate does not meet the hard location constraint for this role.",
+   "Highlight instances where you acted as a technical consultant for internal or external customers."
   ],
   "sector": "AI/ML Infra",
-  "prefilter": 0.5076,
+  "prefilter": 0.4888,
   "heuristic": false,
-  "scored_at": "2026-10-17T14:19:21.805929+00:00"
+  "scored_at": "2026-12-05T19:26:33.972155+00:00"
  },
  "6525c735f1708a16242a0e0b12f34cf4663c073d": {
   "profile_version": "156a74411f2c",
@@ -709,28 +709,6 @@
   "prefilter": 0.4976,
   "heuristic": false,
   "scored_at": "2026-10-06T17:21:27.544472+00:00"
- },
- "7ee7d9b422982036e0740b705babc15f3a893925": {
-  "profile_version": "3bf12a41e63c",
-  "match_score": 78,
-  "confidence": 0.75,
-  "why": "Forward-deployed engineering combines technical work with stakeholder enablement, aligning well with the candidate's experience in building developer tools and enabling internal teams.",
-  "seniority_fit": "target",
-  "role_family": "AI & Machine Learning",
-  "matched_skills": [
-   "Python",
-   "Agentic & RAG Architecture",
-   "Stakeholder Enablement"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Frame your technical skills in terms of 'consultative impact' for end users.",
-   "Highlight your ability to explain complex architectures to non-technical stakeholders."
-  ],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.5062,
-  "heuristic": false,
-  "scored_at": "2026-09-28T18:40:31.886315+00:00"
  },
  "3460f06df0f51adbe42c2ddf8845f30fc68917dc": {
   "profile_version": "3bf12a41e63c",
@@ -1551,30 +1529,6 @@
   "heuristic": false,
   "scored_at": "2026-11-20T19:12:05.196372+00:00"
  },
- "5b3c2d6d3a396d62b9a488fa2661fb2f95c853a3": {
-  "profile_version": "156a74411f2c",
-  "match_score": 85,
-  "confidence": 0.7,
-  "why": "This role offers full remote flexibility and aligns perfectly with the candidate's background in agentic architectures and clinical data productivity. The seniority level is an ideal growth step from 4 years of experience.",
-  "seniority_fit": "stretch",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Agentic Architecture",
-   "CI/CD Pipelines",
-   "REST API Development"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Explicitly link your agentic architecture projects to clinician-facing productivity workflows.",
-   "Detail your experience with high-throughput pipeline maintenance and CI/CD."
-  ],
-  "sector": "Healthcare",
-  "prefilter": 0.4939,
-  "heuristic": false,
-  "scored_at": "2026-11-21T18:08:10.729503+00:00"
- },
  "198186d5d5d2ccfb60e92dec754057632c993a1a": {
   "profile_version": "156a74411f2c",
   "match_score": 30,
@@ -1735,28 +1689,6 @@
   "heuristic": false,
   "scored_at": "2026-11-27T20:08:10.127882+00:00"
  },
- "7b3e4795b62aa493ea269e3eb96092ab708ac22b": {
-  "profile_version": "156a74411f2c",
-  "match_score": 40,
-  "confidence": 0.9,
-  "why": "While technically relevant, the role explicitly requires 6 years of experience, placing it slightly above your current tenure and making it a significant hurdle.",
-  "seniority_fit": "out-of-band",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "Workflow Automation"
-  ],
-  "missing_skills": [
-   "Cloud architecture (General)"
-  ],
-  "resume_suggestions": [
-   "Focus on highlighting senior-level architectural contributions to meet the 6-year experience expectation."
-  ],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.4945,
-  "heuristic": false,
-  "scored_at": "2026-12-02T09:16:00.182563+00:00"
- },
  "249e96a7bf74197529a11e83f82cf4524ea6fb3f": {
   "profile_version": "156a74411f2c",
   "match_score": 88,
@@ -1869,29 +1801,6 @@
   "heuristic": false,
   "scored_at": "2026-12-04T19:50:06.323164+00:00"
  },
- "0e47e5610abc0d9c857129f28981ed077d17e328": {
-  "profile_version": "156a74411f2c",
-  "match_score": 45,
-  "confidence": 0.7,
-  "why": "The focus on IAM and security requirements is a shift from your core automation and analytics work, though it utilizes your requirements gathering and systems background. The compensation is a wide range but potentially hits your floor.",
-  "seniority_fit": "target",
-  "role_family": "Business & Data Analytics",
-  "matched_skills": [
-   "Requirements Gathering"
-  ],
-  "missing_skills": [
-   "Identity and Access Management (IAM)",
-   "Information Security frameworks"
-  ],
-  "resume_suggestions": [
-   "Highlight any past work on internal security tooling or data access governance.",
-   "Frame your analytics experience as technical project management to bridge the gap."
-  ],
-  "sector": "Healthcare",
-  "prefilter": 0.516,
-  "heuristic": false,
-  "scored_at": "2026-12-04T19:50:06.323164+00:00"
- },
  "cbeae0ec4e8fb5e0c47153a5d076cab3796a9288": {
   "profile_version": "156a74411f2c",
   "match_score": 85,
@@ -1912,30 +1821,6 @@
   ],
   "sector": "Consumer/E-commerce",
   "prefilter": 0.5099,
-  "heuristic": false,
-  "scored_at": "2026-12-04T19:50:06.323164+00:00"
- },
- "ecacdb4076410a94ca9e2ca017eb569346c2b605": {
-  "profile_version": "156a74411f2c",
-  "match_score": 40,
-  "confidence": 0.6,
-  "why": "As a Manager level role, this is a clear step up; however, your 4 years of experience may fall short of the typical expectation for an 'II' level management role. The salary is not stated.",
-  "seniority_fit": "stretch",
-  "role_family": "Business & Data Analytics",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Data Modeling"
-  ],
-  "missing_skills": [
-   "People management experience"
-  ],
-  "resume_suggestions": [
-   "Detail any experience mentoring junior developers or leading project workstreams.",
-   "Highlight your role as an automation lead to demonstrate leadership capacity."
-  ],
-  "sector": "Consumer/E-commerce",
-  "prefilter": 0.4923,
   "heuristic": false,
   "scored_at": "2026-12-04T19:50:06.323164+00:00"
  },
@@ -1983,5 +1868,50 @@
   "prefilter": 0.491,
   "heuristic": false,
   "scored_at": "2026-12-04T19:50:06.323164+00:00"
+ },
+ "9dde43793c84ea5380da2d5376f7e3a51dd37103": {
+  "profile_version": "156a74411f2c",
+  "match_score": 65,
+  "confidence": 0.8,
+  "why": "This role aligns with your expertise in workflow automation and process optimization, though it is research-heavy rather than engineering-centric. It meets all compensation and remote criteria.",
+  "seniority_fit": "stretch",
+  "role_family": "Process Optimization & Business Operations",
+  "matched_skills": [
+   "Workflow Automation"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Emphasize your experience in 'democratizing' data tooling for non-technical stakeholders.",
+   "Highlight metrics related to process efficiency gains rather than pure coding throughput."
+  ],
+  "sector": "Fintech",
+  "prefilter": 0.4896,
+  "heuristic": false,
+  "scored_at": "2026-12-05T19:26:33.972155+00:00"
+ },
+ "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793": {
+  "profile_version": "156a74411f2c",
+  "match_score": 40,
+  "confidence": 0.7,
+  "why": "While your technical stack (Python/SQL) is strong, this role is location-restricted to San Francisco and requires deeper data science expertise than your current profile.",
+  "seniority_fit": "out-of-band",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Data Modeling"
+  ],
+  "missing_skills": [
+   "Machine Learning Engineering",
+   "Statistical Modeling"
+  ],
+  "resume_suggestions": [
+   "None; candidate does not meet the hard location constraint for this role.",
+   "Consider pivoting your resume toward 'Integrity Engineering' or 'Risk Operations' to better align with these types of roles."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.4888,
+  "heuristic": false,
+  "scored_at": "2026-12-05T19:26:33.972155+00:00"
  }
 }
