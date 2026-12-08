@@ -843,27 +843,6 @@
   "heuristic": false,
   "scored_at": "2026-10-22T15:57:44.239391+00:00"
  },
- "945969f390040630b49b4b19b6446b9f2e03c181": {
-  "profile_version": "f0d0f31d78de",
-  "match_score": 88,
-  "confidence": 0.85,
-  "why": "Strong engineering-first ML role with high relevance to pipeline/service building, aligning with your internal tooling and automation background.",
-  "seniority_fit": "target",
-  "role_family": "AI & Machine Learning",
-  "matched_skills": [
-   "Python",
-   "CI/CD Pipelines",
-   "Docker & Kubernetes"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Highlight experience with building detection systems or fraud/abuse prevention services."
-  ],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.5139,
-  "heuristic": false,
-  "scored_at": "2026-10-09T17:31:38.964056+00:00"
- },
  "01c3e3b9ba1d3094a6a502377cc4a417bbd31f13": {
   "profile_version": "156a74411f2c",
   "match_score": 95,
@@ -1339,31 +1318,6 @@
   "heuristic": false,
   "scored_at": "2026-11-13T18:38:23.783773+00:00"
  },
- "fd922646374ac1eff2bd2ebcd1dac5233f468cbb": {
-  "profile_version": "156a74411f2c",
-  "match_score": 80,
-  "confidence": 0.9,
-  "why": "Your background in quantitative analysis and data modeling is highly relevant for fraud risk and ML-focused data science roles.",
-  "seniority_fit": "stretch",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Data Modeling",
-   "Quantitative Analytics"
-  ],
-  "missing_skills": [
-   "Machine Learning (Applied)"
-  ],
-  "resume_suggestions": [
-   "Emphasize any past work applying statistical models to risk or fraud detection.",
-   "Highlight projects that required rigorous data validation and precision."
-  ],
-  "sector": "Fintech",
-  "prefilter": 0.4938,
-  "heuristic": false,
-  "scored_at": "2026-11-13T18:38:23.783773+00:00"
- },
  "64a554e241bd30c3d57bed3108b6351013340604": {
   "profile_version": "156a74411f2c",
   "match_score": 85,
@@ -1708,29 +1662,6 @@
   "heuristic": false,
   "scored_at": "2026-12-04T19:50:06.323164+00:00"
  },
- "cbeae0ec4e8fb5e0c47153a5d076cab3796a9288": {
-  "profile_version": "156a74411f2c",
-  "match_score": 85,
-  "confidence": 0.9,
-  "why": "This role is an excellent alignment with your experience in building metrics, dashboards, and automated business analytics solutions. It matches your seniority level and exceeds your salary requirements significantly.",
-  "seniority_fit": "target",
-  "role_family": "Business & Data Analytics",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Data Modeling",
-   "Requirements Gathering"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Quantify the business impact of the automation frameworks you've built.",
-   "Emphasize your experience with AI tooling to align with their specific product focus."
-  ],
-  "sector": "Consumer/E-commerce",
-  "prefilter": 0.5099,
-  "heuristic": false,
-  "scored_at": "2026-12-04T19:50:06.323164+00:00"
- },
  "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23": {
   "profile_version": "156a74411f2c",
   "match_score": 75,
@@ -1912,5 +1843,57 @@
   "prefilter": 0.5063,
   "heuristic": false,
   "scored_at": "2026-12-08T00:40:12.641381+00:00"
+ },
+ "24c0f28d7a8332a4052f379f38b5d709ccf37cfe": {
+  "profile_version": "156a74411f2c",
+  "match_score": 45,
+  "confidence": 0.8,
+  "why": "This is a Solutions Architect (L5) role at Databricks, which is a significant step up from 4 years of experience and is likely targeted at someone with 7-10+ years. While Michael's experience in pipeline orchestration and developer tooling is relevant, the seniority requirement creates a hard ceiling.",
+  "seniority_fit": "out-of-band",
+  "role_family": "Solutions & Technical Consulting",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "REST API Development"
+  ],
+  "missing_skills": [
+   "Pre-sales architecture strategy",
+   "Customer-facing technical advisory"
+  ],
+  "resume_suggestions": [
+   "Highlight client-facing project implementations and technical communication skills.",
+   "Emphasize quantitative business outcomes of the developer tools you built."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.5556,
+  "heuristic": false,
+  "scored_at": "2026-12-08T22:31:32.179604+00:00"
+ },
+ "794e083f32a55da2737a3517079a082fcc13b469": {
+  "profile_version": "156a74411f2c",
+  "match_score": 88,
+  "confidence": 0.9,
+  "why": "The role perfectly aligns with Michael's expertise in agentic architectures and workflow orchestration, and the 5-year experience requirement is a natural progression for a 4-year candidate. It satisfies both the compensation and remote work requirements.",
+  "seniority_fit": "stretch",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Workflow Automation",
+   "Agentic Architecture",
+   "Data Modeling"
+  ],
+  "missing_skills": [
+   "Machine learning productionization",
+   "AI governance"
+  ],
+  "resume_suggestions": [
+   "Explicitly label past projects involving LLM integration or agentic flows.",
+   "Highlight any experience with data preparation and governance workflows to match Dataiku's platform value proposition."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.5113,
+  "heuristic": false,
+  "scored_at": "2026-12-08T22:31:32.179604+00:00"
  }
 }
