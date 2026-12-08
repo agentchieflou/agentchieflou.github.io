@@ -1851,5 +1851,36 @@
   ],
   "blockers": [],
   "v": 4
+ },
+ "52c5b49e186a7a22d573c1e9677737876e252971": {
+  "total": 14,
+  "standing": 9,
+  "specific": [
+   {
+    "q": "Please indicate whether you are either a citizen or resident of any of the following countries: Cuba, Iran, North Korea, Syria or Crimea Region of Ukraine.",
+    "options": [
+     "Yes",
+     "No"
+    ]
+   },
+   {
+    "q": "By clicking the \"Acknowledge\" button, you acknowledge that Twilio processes data in accordance with the Twilio Applicant Privacy Policy.",
+    "options": [
+     "Acknowledge"
+    ]
+   },
+   {
+    "q": "By checking this box, I confirm I have read, reviewed and understood the guidelines outlined in the Candidate AI Responsible Use Policy. I affirm that all the information and materials I submit throughout my application and candidacy will reflect my own work and experience.",
+    "options": [
+     "Acknowledge"
+    ]
+   }
+  ],
+  "uploads": [
+   "Resume/CV",
+   "Cover Letter"
+  ],
+  "blockers": [],
+  "v": 4
  }
 }
