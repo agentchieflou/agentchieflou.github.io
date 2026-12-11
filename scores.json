@@ -1731,54 +1731,6 @@
   "heuristic": false,
   "scored_at": "2026-12-10T01:38:39.666406+00:00"
  },
- "7cf99af68ac5d4fb68367636d2eb896cb94e2160": {
-  "profile_version": "156a74411f2c",
-  "match_score": 85,
-  "confidence": 0.9,
-  "why": "Excellent alignment with Michael's expertise in agentic architectures and Python-based automation, with a salary well above the threshold.",
-  "seniority_fit": "stretch",
-  "role_family": "AI & Machine Learning",
-  "matched_skills": [
-   "Python",
-   "Agentic Architecture",
-   "REST API Development"
-  ],
-  "missing_skills": [
-   "Public Sector Compliance"
-  ],
-  "resume_suggestions": [
-   "Quantify the impact of your agentic workflows in previous roles.",
-   "Highlight any experience working with secure or mission-critical environments."
-  ],
-  "sector": "Government/Public Sector",
-  "prefilter": 0.522,
-  "heuristic": false,
-  "scored_at": "2026-12-10T01:38:39.666406+00:00"
- },
- "2b04b0ed1f0cac9097d9db83736851b3f62fe204": {
-  "profile_version": "156a74411f2c",
-  "match_score": 90,
-  "confidence": 0.95,
-  "why": "Strong fit for the candidate's core stack (Python/SQL) and workflow automation background, with clear potential for career growth.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Workflow Automation",
-   "Data Modeling",
-   "CI/CD Pipelines"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Explicitly list experience with Snowflake or Databricks if applicable.",
-   "Emphasize 'builder mindset' projects that automated manual data processes."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5133,
-  "heuristic": false,
-  "scored_at": "2026-12-10T01:38:39.666406+00:00"
- },
  "38e0bb8a97439044c0d76ead29892fcfed32b3c5": {
   "profile_version": "156a74411f2c",
   "match_score": 75,
@@ -1925,5 +1877,96 @@
   "prefilter": 0.4879,
   "heuristic": false,
   "scored_at": "2026-12-10T01:38:39.666406+00:00"
+ },
+ "ffdc4f1af2765928c63e4ded0d0b958c6a3b70db": {
+  "profile_version": "156a74411f2c",
+  "match_score": 45,
+  "confidence": 0.8,
+  "why": "The role is focused on project management and implementation rather than the engineering and automation focus of the candidate's background. While the experience level aligns, the technical overlap is weak.",
+  "seniority_fit": "target",
+  "role_family": "Solutions & Technical Consulting",
+  "matched_skills": [],
+  "missing_skills": [
+   "Project Management",
+   "Consulting"
+  ],
+  "resume_suggestions": [
+   "Highlight client-facing project leadership experience.",
+   "Emphasize cross-functional stakeholder management."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.521,
+  "heuristic": false,
+  "scored_at": "2026-12-11T04:33:51.319078+00:00"
+ },
+ "6f2d4ea474d3297180d1f7ead615d786008a12cb": {
+  "profile_version": "156a74411f2c",
+  "match_score": 85,
+  "confidence": 0.9,
+  "why": "Excellent alignment with the candidate's 4-year experience and expertise in data engineering and automation workflows. The role allows for significant technical growth while utilizing their existing Python and SQL stack.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Data Modeling"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Emphasize experience in migrating or building data platforms.",
+   "Showcase ability to build automated reporting frameworks."
+  ],
+  "sector": "Consumer/E-commerce",
+  "prefilter": 0.5072,
+  "heuristic": false,
+  "scored_at": "2026-12-11T04:33:51.319078+00:00"
+ },
+ "d8f993bb18d82a4c779a029deba9371197b84c43": {
+  "profile_version": "156a74411f2c",
+  "match_score": 30,
+  "confidence": 0.9,
+  "why": "This is a strictly on-site role in San Francisco, failing the candidate's mandatory remote requirement. Despite high technical alignment with their skills, the location constraint precludes a higher score.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Data Modeling"
+  ],
+  "missing_skills": [
+   "Snowflake",
+   "Databricks"
+  ],
+  "resume_suggestions": [
+   "Explicitly state preference for remote work in the objective.",
+   "Add specific cloud warehouse optimization projects."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.5063,
+  "heuristic": false,
+  "scored_at": "2026-12-11T04:33:51.319078+00:00"
+ },
+ "94ce83f71b00166a02fa7df2761ec45370f5f0d9": {
+  "profile_version": "156a74411f2c",
+  "match_score": 90,
+  "confidence": 0.9,
+  "why": "Perfectly aligns with the candidate's specialization in agentic architectures and Python-based automation. The remote flexibility and salary range meet all candidate criteria.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Agentic Architecture",
+   "CI/CD Pipelines"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Highlight specific agentic architecture projects.",
+   "Emphasize experience with enterprise AI orchestration."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.503,
+  "heuristic": false,
+  "scored_at": "2026-12-11T04:33:51.319078+00:00"
  }
 }
