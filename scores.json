@@ -882,28 +882,6 @@
   "heuristic": false,
   "scored_at": "2026-10-22T15:57:44.239391+00:00"
  },
- "84dcbe5d950e4bfc6e070bb581b8ad55853ddfc4": {
-  "profile_version": "156a74411f2c",
-  "match_score": 65,
-  "confidence": 0.75,
-  "why": "A good match, but this is a Product Management role rather than an Engineering/Analytics role, requiring a shift in focus.",
-  "seniority_fit": "stretch",
-  "role_family": "Technical Strategy & Product",
-  "matched_skills": [
-   "Requirements Gathering",
-   "Data Modeling"
-  ],
-  "missing_skills": [
-   "Product Management Lifecycle"
-  ],
-  "resume_suggestions": [
-   "Tailor your experience to highlight product-strategy and feature-prioritization."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5169,
-  "heuristic": false,
-  "scored_at": "2026-10-22T15:57:44.239391+00:00"
- },
  "5574c222c5f565b187fad5cd1c76f80de4b5d29b": {
   "profile_version": "156a74411f2c",
   "match_score": 75,
@@ -1274,27 +1252,6 @@
   ],
   "sector": "Enterprise SaaS/DevTools",
   "prefilter": 0.5131,
-  "heuristic": false,
-  "scored_at": "2026-11-19T19:33:50.122131+00:00"
- },
- "17cba9f02d650fcac08c5f1571020d93218bfbec": {
-  "profile_version": "156a74411f2c",
-  "match_score": 40,
-  "confidence": 0.9,
-  "why": "The compensation range fails to meet the minimum threshold of $130,000, and the role requires relocation to Seattle.",
-  "seniority_fit": "target",
-  "role_family": "AI & Machine Learning",
-  "matched_skills": [
-   "Python",
-   "Agentic Architecture"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Showcase your specific implementations of agentic architectures to stand out.",
-   "Quantify the impact of your workflow automation on team productivity."
-  ],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.5047,
   "heuristic": false,
   "scored_at": "2026-11-19T19:33:50.122131+00:00"
  },
@@ -2071,30 +2028,6 @@
   "heuristic": false,
   "scored_at": "2026-12-17T17:17:03.808645+00:00"
  },
- "c62f70b9d59b02478f241b5b6a8325c0fd129fdf": {
-  "profile_version": "156a74411f2c",
-  "match_score": 65,
-  "confidence": 0.7,
-  "why": "The role aligns well with the candidate's background in workflow automation and data movement. Compensation is missing and not confirmed to meet the $130k threshold, which is a significant risk factor.",
-  "seniority_fit": "target",
-  "role_family": "Process Optimization & Business Operations",
-  "matched_skills": [
-   "Workflow Automation",
-   "Data Modeling",
-   "REST API Development"
-  ],
-  "missing_skills": [
-   "Revenue Operations Strategy"
-  ],
-  "resume_suggestions": [
-   "Frame internal developer tool projects as 'Revenue Operations' enablers to show business impact.",
-   "Quantify how your automation frameworks reduced manual work or operational overhead."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5079,
-  "heuristic": false,
-  "scored_at": "2026-12-17T17:17:03.808645+00:00"
- },
  "d8f993bb18d82a4c779a029deba9371197b84c43": {
   "profile_version": "156a74411f2c",
   "match_score": 20,
@@ -2119,29 +2052,165 @@
   "heuristic": false,
   "scored_at": "2026-12-17T17:17:03.808645+00:00"
  },
- "566b99d7b98360783cd040b4c6d4587ec84bc9a3": {
+ "5ce99aa29836908d97610074bc5572e07ba068c5": {
+  "profile_version": "156a74411f2c",
+  "match_score": 82,
+  "confidence": 0.9,
+  "why": "The role perfectly aligns with your expertise in building scalable data/AI platforms and workflow automation. It leverages your background in agentic architectures and Python-based orchestration within an enterprise data ecosystem.",
+  "seniority_fit": "stretch",
+  "role_family": "Solutions & Technical Consulting",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Data Modeling",
+   "REST API Development"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Highlight specific instances of scaling developer tooling to support internal users.",
+   "Emphasize technical advisory or strategy experience to align with the consultative nature of Solutions Architecture."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.5448,
+  "heuristic": false,
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+ },
+ "31dd9fd54b0cb8fa82e106472562c1b7bd264b6e": {
+  "profile_version": "156a74411f2c",
+  "match_score": 82,
+  "confidence": 0.9,
+  "why": "This is functionally identical to the previous Databricks listing, matching your background in scalable data infrastructure and agentic system implementation.",
+  "seniority_fit": "stretch",
+  "role_family": "Solutions & Technical Consulting",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Data Modeling",
+   "REST API Development"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Focus on ROI metrics achieved through the data automation frameworks you have built.",
+   "Highlight your capability to bridge the gap between technical requirements and business outcomes."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.5404,
+  "heuristic": false,
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+ },
+ "800fe39000fc42a03dc1ddfbac117e130d04f072": {
   "profile_version": "156a74411f2c",
   "match_score": 75,
   "confidence": 0.8,
-  "why": "This is a strong match for the candidate's skills in automation and agentic architectures. The role aligns with the 4-year experience mark, though the lack of salary transparency requires verification to ensure it meets the $130k floor.",
+  "why": "Strong overlap with your skills in building agentic systems and high-throughput automation. The role requires the exact type of technical rigor you possess in infrastructure/pipeline development.",
+  "seniority_fit": "stretch",
+  "role_family": "Technical Strategy & Product",
+  "matched_skills": [
+   "Python",
+   "Kubernetes/OpenShift",
+   "Workflow Automation",
+   "CI/CD Pipelines"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Explicitly frame your work on internal tooling as 'Developer Velocity' or 'Capacity Planning' optimizations.",
+   "Detail your experience in reliability and performance scaling."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.5252,
+  "heuristic": false,
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+ },
+ "4fdc0077bcb4d1929bc5e89d83e986576827b024": {
+  "profile_version": "156a74411f2c",
+  "match_score": 78,
+  "confidence": 0.85,
+  "why": "Your background in building developer tooling directly supports the 'Developer Velocity' mandate. Your experience with CI/CD and automation is a direct match for this platform-engineering focused role.",
+  "seniority_fit": "stretch",
+  "role_family": "Technical Strategy & Product",
+  "matched_skills": [
+   "Python",
+   "CI/CD Pipelines",
+   "Workflow Automation",
+   "Kubernetes/OpenShift"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Emphasize your role in reducing 'time-to-market' or developer friction through your tooling projects.",
+   "Showcase your ability to build production-grade internal systems."
+  ],
+  "sector": "AI/ML Infra",
+  "prefilter": 0.5243,
+  "heuristic": false,
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+ },
+ "e2a3309a1b9b2b65425c47d795a45f6f574ca675": {
+  "profile_version": "156a74411f2c",
+  "match_score": 70,
+  "confidence": 0.8,
+  "why": "This role heavily leverages your specialization in agentic architectures for business transformation. It fits your 4-year experience profile well, as the required 5 years is a minor deviation.",
+  "seniority_fit": "target",
+  "role_family": "AI & Machine Learning",
+  "matched_skills": [
+   "Python",
+   "Agentic Architecture",
+   "Workflow Automation",
+   "Quantitative Analytics"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Highlight any previous work where you embedded AI solutions directly into non-technical team workflows.",
+   "Quantify your experience in business analytics and financial modeling."
+  ],
+  "sector": "Fintech",
+  "prefilter": 0.5166,
+  "heuristic": false,
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+ },
+ "ecf98a334adb430676d3810b2ba8599db679452c": {
+  "profile_version": "156a74411f2c",
+  "match_score": 65,
+  "confidence": 0.75,
+  "why": "Strong alignment with the company's focus on automated data movement. The operational focus matches your background in process optimization and pipeline orchestration.",
+  "seniority_fit": "target",
+  "role_family": "Process Optimization & Business Operations",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Workflow Automation",
+   "Data Modeling"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Highlight your technical approach to operational challenges (e.g., how you use automation to solve business process bottlenecks).",
+   "Emphasize your familiarity with REST API integration patterns."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.5049,
+  "heuristic": false,
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+ },
+ "72753902bc7646062eaff69223f9134a8e61afeb": {
+  "profile_version": "156a74411f2c",
+  "match_score": 72,
+  "confidence": 0.85,
+  "why": "This is a direct fit for your current 4-year tenure and your dual competency in analytical modeling and automated workflows. It utilizes your quantitative background within an enterprise SaaS framework.",
   "seniority_fit": "target",
   "role_family": "Analytics & Data Engineering",
   "matched_skills": [
    "Python",
-   "Workflow Automation",
-   "Agentic Architecture",
-   "CI/CD Pipelines"
+   "SQL",
+   "Quantitative Analytics",
+   "Data Modeling"
   ],
-  "missing_skills": [
-   "Machine Learning Engineering"
-  ],
+  "missing_skills": [],
   "resume_suggestions": [
-   "Explicitly mention 'Agentic Architecture' in your summary as it is a core keyword for this role.",
-   "Highlight instances where automation improved cross-team collaboration."
+   "Highlight your contributions to building AI-powered work management or automation features.",
+   "Ensure your experience with collaborative tools and internal workflows is prominently featured."
   ],
   "sector": "Enterprise SaaS/DevTools",
   "prefilter": 0.4998,
   "heuristic": false,
-  "scored_at": "2026-12-17T17:17:03.808645+00:00"
+  "scored_at": "2026-12-18T16:52:15.375146+00:00"
  }
 }

@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-17T17:17:04.812783+00:00",
+ "generated_at": "2026-12-18T16:52:16.492589+00:00",
  "profile_version": "156a74411f2c",
  "totals": {
-  "discovered_all_time": 2633,
-  "live": 241
+  "discovered_all_time": 2645,
+  "live": 249
  },
  "skills": [
   {
@@ -93,16 +93,6 @@
  ],
  "ghost_skills": [
   {
-   "id": "ghost-machine learning operations",
-   "name": "Machine Learning Operations",
-   "ghost": true
-  },
-  {
-   "id": "ghost-capacity planning metrics",
-   "name": "Capacity Planning Metrics",
-   "ghost": true
-  },
-  {
    "id": "ghost-ai evaluation metrics",
    "name": "AI Evaluation Metrics",
    "ghost": true
@@ -118,8 +108,8 @@
    "ghost": true
   },
   {
-   "id": "ghost-machine learning deep production experience",
-   "name": "Machine Learning (deep production experience)",
+   "id": "ghost-machine learning engineering platforms",
+   "name": "Machine Learning engineering platforms",
    "ghost": true
   },
   {
@@ -128,33 +118,13 @@
    "ghost": true
   },
   {
-   "id": "ghost-machine learning specific experience",
-   "name": "Machine Learning specific experience",
-   "ghost": true
-  },
-  {
-   "id": "ghost-customer facing technical presentation",
-   "name": "Customer-facing technical presentation",
-   "ghost": true
-  },
-  {
-   "id": "ghost-sales engineering discovery methodology",
-   "name": "Sales engineering discovery methodology",
+   "id": "ghost-data science statistical modeling specific frameworks",
+   "name": "Data Science/Statistical modeling specific frameworks",
    "ghost": true
   },
   {
    "id": "ghost-vendor management",
    "name": "Vendor Management",
-   "ghost": true
-  },
-  {
-   "id": "ghost-network engineering",
-   "name": "Network Engineering",
-   "ghost": true
-  },
-  {
-   "id": "ghost-machine learning engineering",
-   "name": "Machine Learning Engineering",
    "ghost": true
   },
   {
@@ -168,11 +138,6 @@
    "ghost": true
   },
   {
-   "id": "ghost-revenue operations strategy",
-   "name": "Revenue Operations Strategy",
-   "ghost": true
-  },
-  {
    "id": "ghost-program management",
    "name": "Program Management",
    "ghost": true
@@ -180,11 +145,6 @@
   {
    "id": "ghost-infrastructure capacity planning",
    "name": "Infrastructure Capacity Planning",
-   "ghost": true
-  },
-  {
-   "id": "ghost-public sector deployment experience",
-   "name": "Public Sector deployment experience",
    "ghost": true
   },
   {
@@ -200,11 +160,6 @@
   {
    "id": "ghost-people management",
    "name": "People Management",
-   "ghost": true
-  },
-  {
-   "id": "ghost-statistical modeling",
-   "name": "Statistical Modeling",
    "ghost": true
   },
   {
@@ -225,18 +180,32 @@
  ],
  "jobs": [
   {
-   "id": "01c3e3b9ba1d3094a6a502377cc4a417bbd31f13",
-   "title": "Senior Analytics Engineer",
-   "company": "Temporal",
-   "sector": "Enterprise SaaS/DevTools",
-   "company_description": "Durable Execution Solutions | Temporal\nSkip to main content\nNew features for faster build and reliable AI |\nSee what you missed at Replay 2026 âº\nAbout\nCareers\nTalk to Sales\nPlatform\nOverview\nHow Temporal Works\nTemporal Cloud\nSecurity\nPlatform\nDocs\nPricing\nUse Cases\nCustomer Stories\nBy Industry\nAI\n",
-   "location": "United States (Remote)",
-   "salary": "$172,000-$220,000",
-   "url": "https://jobs.ashbyhq.com/temporal/5d1cf6ea-c2c4-491a-b19a-ab95767c0d4b",
+   "id": "a70c02ad24b666661124b734e541d02df99408a2",
+   "title": "Senior AI Product Engineer - ClickStack",
+   "company": "Clickhouse",
+   "sector": "AI/ML Infra",
+   "company_description": "Fast Open-Source OLAP DBMS | ClickHouse\nSkip to content\nCopy logo as SVG\nDownload full logo\nDownload logomark\nOpen search\nOpen region selector\nEnglish\nJapanese\nKorean\nChinese\nFrench\nSpanish\nPortuguese\nArabic\nOpen menu\nProducts\nProducts\nClickHouse Cloud\nThe best way to use ClickHouse.\nAvailable on AW",
+   "location": "United States",
+   "salary": "$190,000-$250,000",
+   "url": "https://jobs.ashbyhq.com/clickhouse/03b2433e-6a7b-4f79-a75e-c7371365d527",
    "source": "ashby",
    "score": 95,
-   "confidence": 0.95,
-   "why": "The role perfectly mirrors your background in building analytical systems, data layers, and agentic integrations within a developer-tooling company."
+   "confidence": 0.9,
+   "why": "This is the most technically aligned role, requiring deep agentic architecture experience and Python development at scale. It leverages all of Michael's niche expertise in observability and agent design."
+  },
+  {
+   "id": "6960211798bc9bde70aec7602682922d1c94d241",
+   "title": "Senior Market Data Engineer",
+   "company": "Coinbase",
+   "sector": "Fintech",
+   "company_description": "Coinbase - Buy and Sell Bitcoin, Ethereum, and more with trust\nSkip to content\nSkip to site index\nEarn up to $2,000 when you buy $50 in crypto¹\nCryptocurrencies\nIndividuals\nTrade\n󰨂\nCrypto\nBuy and sell cryptocurrencies\n󰨈\nPrediction markets\nNew\nTrade on sports, crypto, politics, and more\n󰧶\nDerivatives",
+   "location": "Remote - USA",
+   "salary": "$191,250\n—\n$225,000",
+   "url": "https://www.coinbase.com/careers/positions/8180833?gh_jid=8180833",
+   "source": "greenhouse",
+   "score": 92,
+   "confidence": 0.9,
+   "why": "The technical stack requirements (Python, SQL, CI/CD, Data Modeling) are an almost perfect match for the candidate's experience in building scalable data systems. The compensation is excellent and fits the candidate's goal for a high-impact, senior-level role."
   },
   {
    "id": "c04dafa8df207fad075cf06844a465a29c9bb644",
@@ -295,60 +264,46 @@
    "why": "Excellent alignment with internal dev productivity tools in an AI-native infrastructure startup."
   },
   {
-   "id": "541ee1a6f8c3e95258b4cf7b448b3715dac4a877",
-   "title": "Senior Solutions Architect, Commercial",
-   "company": "Temporal",
-   "sector": "Enterprise SaaS/DevTools",
-   "company_description": "Durable Execution Solutions | Temporal\nSkip to main content\nNew features for faster build and reliable AI |\nSee what you missed at Replay 2026 âº\nAbout\nCareers\nTalk to Sales\nPlatform\nOverview\nHow Temporal Works\nTemporal Cloud\nSecurity\nPlatform\nDocs\nPricing\nUse Cases\nCustomer Stories\nBy Industry\nAI\n",
-   "location": "United States (Remote)",
-   "salary": "$140,000-$183,750",
-   "url": "https://jobs.ashbyhq.com/temporal/4fb93fe2-4784-4ef9-89bd-eee7d737b2dc",
-   "source": "ashby",
-   "score": 88,
-   "confidence": 0.9,
-   "why": "The role perfectly aligns with Michael's expertise in workflow automation and distributed systems. The focus on agentic capabilities directly leverages his background in agentic architectures and Python-based orchestration."
-  },
-  {
-   "id": "f27c3f07c6c8a3867d93281f5951f13f03130f76",
-   "title": "Senior Machine Learning Engineer, Nova Intelligence",
-   "company": "Iterable",
-   "sector": "Enterprise SaaS/DevTools",
-   "company_description": "AI Customer Engagement Platform for Real-Time, Personalized Experiences\nPRODUCT\n+\nPlatform Overview\nWhat’s New\nAI & Agentic Intelligence\nCampaigns\nJourneys\nPlatform Tour\nSOLUTIONS\n+\nConsumer Applications & Services\nFintech\nOnline Marketplaces\nRetail & Ecommerce\nNews & Publishing\nSports Entertainment",
-   "location": "REMOTE - US",
-   "salary": "$150,000-$250,000",
-   "url": "https://jobs.ashbyhq.com/iterable/8ac0f284-3b6f-4edd-b0b0-55f96f75046b",
-   "source": "ashby",
-   "score": 88,
-   "confidence": 0.9,
-   "why": "Excellent alignment with agentic intelligence and automated workflow development, offering significant growth as a Senior ML Engineer."
-  },
-  {
-   "id": "feb1c74ff4f9f700f40c8c886b388195d1fc6a13",
-   "title": "Data Scientist, Capacity Analysis & Tooling",
+   "id": "75c35f51c5b63b69e626def7d3097b44a1aeaa22",
+   "title": "AI Systems Engineer, Codex Agents",
    "company": "Openai",
    "sector": "AI/ML Infra",
    "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
    "location": "San Francisco",
-   "salary": "$266,000-$385,000",
-   "url": "https://jobs.ashbyhq.com/openai/4948533f-1df6-49f7-af9e-a2da0e02ebca",
+   "salary": "$230,000-$385,000",
+   "url": "https://jobs.ashbyhq.com/openai/de06790a-7243-4e33-a6f1-e7bd34009588",
    "source": "ashby",
-   "score": 85,
+   "score": 90,
    "confidence": 0.9,
-   "why": "The role perfectly aligns with your experience in building internal developer tooling and high-throughput automation for infrastructure capacity management."
+   "why": "Highly relevant given your specialization in agentic architectures and backend execution systems."
   },
   {
-   "id": "80773a26f3fbf0785f445b95aebd0db634010d1f",
-   "title": "Solutions Engineer - Commercial (New Business)",
-   "company": "Tailscale",
+   "id": "249e96a7bf74197529a11e83f82cf4524ea6fb3f",
+   "title": "AI Operations Engineer - NAMER",
+   "company": "Clickhouse",
    "sector": "Enterprise SaaS/DevTools",
-   "company_description": "Tailscale | Secure Connectivity for AI, IoT & Multi-Cloud\nJoin us in San Francisco for TailscaleUp!\nGrab your ticket ->\nBlog\nDocs\nDownload\nContact sales\nPlatform\nMeet Tailscale\nHow Tailscale Works\nWireGuard® for Enterprises\nFeatures\nIntegrations\nDocs\nDownload\nCompare Tailscale\nProducts\nBusiness VPN\n",
-   "location": "Remote (United States)",
-   "salary": "$150,000\n—\n$200,000",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4722326005",
+   "company_description": "Fast Open-Source OLAP DBMS | ClickHouse\nSkip to content\nCopy logo as SVG\nDownload full logo\nDownload logomark\nOpen search\nOpen region selector\nEnglish\nJapanese\nKorean\nChinese\nFrench\nSpanish\nPortuguese\nArabic\nOpen menu\nProducts\nProducts\nClickHouse Cloud\nThe best way to use ClickHouse.\nAvailable on AW",
+   "location": "NAMER and LatAm",
+   "salary": "$118,000-$143,000",
+   "url": "https://jobs.ashbyhq.com/clickhouse/e0a5ee0f-44b9-4b96-8504-b576cc843966",
+   "source": "ashby",
+   "score": 88,
+   "confidence": 0.95,
+   "why": "This is a direct fit for your 'Agentic Architecture' and 'Workflow Automation' background, focusing on building out internal AI Ops functions. It meets your compensation requirements and provides a clear technical growth path into AI infrastructure."
+  },
+  {
+   "id": "52c5b49e186a7a22d573c1e9677737876e252971",
+   "title": "RevOps Business Automation Manager (AI Workflows & GTM Systems)",
+   "company": "Twilio",
+   "sector": "Enterprise SaaS/DevTools",
+   "company_description": "Conversational AI and APIs for SMS, Email, Voice | Twilio\nEnglish\nAn icon of a down chevron\nEnglish\nAn icon of a checkmark\nFrench\nGerman\nJapanese\nPortuguese\nSpanish\nSupport\nAn icon of a down chevron\nHelp Center\nSupport Plans\nPartner Solutions\nLogin\nAn icon of a down chevron\nLog in to\nTwilio Console\n",
+   "location": "Remote - US",
+   "salary": null,
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8460569",
    "source": "greenhouse",
-   "score": 85,
+   "score": 88,
    "confidence": 0.9,
-   "why": "This is a strong match as it requires technical process engineering and solution design, which leverages Michael's experience with internal tools and infrastructure access. The compensation is well above the threshold, and the seniority level is ideal for someone with 4 years of experience."
+   "why": "The role perfectly aligns with your experience in building scalable automation and agentic workflows within a business operations context. It is fully remote, fits your seniority band, and utilizes your Python and workflow automation background."
   },
   {
    "id": "8166377b99e2383024fc383ae7d6410582a77ec6",
@@ -379,46 +334,74 @@
    "why": "This role is an excellent fit for your 'agentic architecture' expertise and AI-native skill set, while offering a strong compensation package. It perfectly bridges the gap between your technical engineering background and business strategy application."
   },
   {
-   "id": "e0f2b97f5318dfcda2b31656553f62b3e3e6f5f8",
-   "title": "Data Engineer, Core Experimentation",
-   "company": "Openai",
-   "sector": "AI/ML Infra",
-   "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
-   "location": "Seattle",
-   "salary": "$347,000-$385,000",
-   "url": "https://jobs.ashbyhq.com/openai/2796d32a-9f7c-4008-a2c5-50dd53b0f2fe",
-   "source": "ashby",
+   "id": "6f2d4ea474d3297180d1f7ead615d786008a12cb",
+   "title": "Senior Data Engineer, Marketing",
+   "company": "ŌURA",
+   "sector": "Consumer/E-commerce",
+   "company_description": "Pigment EPM platform. Oura is mid-implementation of Pigment as our unified planning system-of-record, replacing fragmented spreadsheets across FP&A and Supply Chain.",
+   "location": "Remote - United States",
+   "salary": null,
+   "url": "https://job-boards.greenhouse.io/oura/jobs/4545932009",
+   "source": "greenhouse",
    "score": 85,
-   "confidence": 0.85,
-   "why": "Fits perfectly with your experience in experimentation platforms and analytical infrastructure."
+   "confidence": 0.9,
+   "why": "Excellent alignment with the candidate's 4-year experience and expertise in data engineering and automation workflows. The role allows for significant technical growth while utilizing their existing Python and SQL stack."
   },
   {
-   "id": "5f8ca320d821126534d88fb018de186dbc914fb5",
-   "title": "Machine Learning Engineer, API Multicloud",
-   "company": "Openai",
+   "id": "e72dabcc9801e616cf3daaf590cc3181871a02f6",
+   "title": "Senior Solutions Engineer",
+   "company": "Redoxengine",
+   "sector": "Healthcare",
+   "company_description": "Your healthcare data integration problems, solved.\nSkip to content\nPlatform\nPlatform Overview\nPlatform Security\nManaged Services\nConnection Network\nExplore\nConnected Solutions\nPartners\nSolutions\nVendors\nProviders\nPayers\nEHRs\nLife Sciences\nUse Cases\nResources\nDev Docs\nBlog\nCase Studies\nEvents & Confe",
+   "location": "Remote",
+   "salary": "$130,000-$150,000",
+   "url": "https://jobs.lever.co/redoxengine/3bc12e88-5f4f-478a-b309-8734ca791344",
+   "source": "lever",
+   "score": 85,
+   "confidence": 0.9,
+   "why": "Matches your experience in REST API development and data orchestration within an enterprise SaaS context. It hits your compensation requirements and aligns with your 4-5 year experience bracket."
+  },
+  {
+   "id": "152f55197d2c3e0853b8e9acec4fac7a7a5608a0",
+   "title": "Solutions Architect",
+   "company": "Vercel",
+   "sector": "Enterprise SaaS/DevTools",
+   "company_description": "Agentic Infrastructure - Vercel\nSkip to content\nCopy Wordmark\nCopy Logo\nDownload Brand Assets\nBrand Guidelines\nProducts\nAgent Stack\nAI SDK\nAI Gateway\nSandbox\nPassport\nConnect\neve\nCore Platform\nSecurity\nContent Delivery\nFluid Compute\nObservability\nWorkflows\nCI/CD\nTools\nNext.js\nVercel Agent\nVercel Plu",
+   "location": "Hybrid - San Francisco, New York City, Austin",
+   "salary": "$190,000 - $340,000",
+   "url": "https://job-boards.greenhouse.io/vercel/jobs/5806749004",
+   "source": "greenhouse",
+   "score": 85,
+   "confidence": 0.9,
+   "why": "Excellent alignment with your expertise in agentic infrastructure and developer experience."
+  },
+  {
+   "id": "6525c735f1708a16242a0e0b12f34cf4663c073d",
+   "title": "Solutions Architect",
+   "company": "Baseten",
    "sector": "AI/ML Infra",
-   "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
+   "company_description": "Inference Platform: Deploy AI models in production | Baseten\nAnnouncing our Series F\n.\nLearn more\nProducts\nSolutions\nResources\nResearch\nCustomers\nPricing\nModels\nDocs\nLog in\nGet started\nInference is everything\nThe fastest model runtimes, cross-cloud high availability, and seamless developer workflows",
    "location": "San Francisco",
-   "salary": "$223,000-$423,000",
-   "url": "https://jobs.ashbyhq.com/openai/5acf4854-1d42-40ca-bff8-4f6f04cdce68",
+   "salary": "$165,000-$330,000",
+   "url": "https://jobs.ashbyhq.com/baseten/c64515f9-a8f7-4633-9340-17cda56b1ef0",
    "source": "ashby",
    "score": 85,
-   "confidence": 0.85,
-   "why": "Highly relevant as it requires infrastructure operations knowledge and agentic runtime experience."
+   "confidence": 0.9,
+   "why": "Highly relevant for a solutions architect at an AI inference-focused company, perfectly leveraging your agentic background."
   },
   {
-   "id": "19bc4163728fbdfbbf97262eb950f61a4fd19af6",
-   "title": "Senior Data Engineer",
-   "company": "Socure",
+   "id": "9fce091ae879275fc8320bc73d265a65fdbeae00",
+   "title": "Technical Consultant | Mid-Market",
+   "company": "Ramp",
    "sector": "Fintech",
-   "company_description": "Identity Verification Platform for AI Risk Decisioning | Socure\nIndustries\nFintechs\nSponsor Banks\nCrypto\nBanking\neCommerce\nSocial & Dating\nMarketplace & Gig Economy\nGaming\nWorkforce\nTelco\nIndustries\nFintechs\nSponsor Banks\nCrypto\nBanking\neCommerce\nSocial & Dating\nMarketplace & Gig Economy\nGaming\nWork",
-   "location": "Remote - USA",
-   "salary": "$160,000-$195,000",
-   "url": "https://jobs.ashbyhq.com/socure/6b0e7888-8842-49ca-a9d0-97eddde7003a",
+   "company_description": "Spend Management, Corporate Cards & Accounts Payable Solutions | Ramp\nclose\nNew: AI Token Spend Management — see, understand, and control your AI bill.\nLearn more\nProducts\nPartners\nSolutions\nResources\nCustomers\nPricing\nSign in\nSee a demo\narrow_back_ios\nBack\nUS corporate payments processed by Ramp:\n0",
+   "location": "Remote (US)",
+   "salary": "$168,000-$231,000",
+   "url": "https://jobs.ashbyhq.com/ramp/03e2d4e1-73ad-4f09-a058-2eb9ce34c2bc",
    "source": "ashby",
    "score": 85,
-   "confidence": 0.85,
-   "why": "Great fit for your data engineering and automation background in a high-security fintech environment."
+   "confidence": 0.9,
+   "why": "Solid alignment with technical consulting for financial infrastructure."
   },
   {
    "id": "0080b932af49ad3562b8e517e090f8b3b95b1e0a",
@@ -533,6 +516,34 @@
    "why": "High technical overlap with ClickHouse's data stack and strong interest in Agentic Data architectures."
   },
   {
+   "id": "5ce99aa29836908d97610074bc5572e07ba068c5",
+   "title": "Solutions Architect - Digital Native Business (DNB)",
+   "company": "Databricks",
+   "sector": "AI/ML Infra",
+   "company_description": "Databricks: Leading Data and AI Platform for Enterprises\nSkip to main content\nLogin\nWhy Databricks\nDiscover\nFor App Developers\nFor Executives\nFor Startups\nLakehouse Architecture\nDatabricks AI Research\nCustomers\nCustomer Stories\nPartners\nPartner Overview\nExplore the Databricks partner ecosystem\nPartn",
+   "location": "Remote - California; San Francisco, California",
+   "salary": "$180,",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002",
+   "source": "greenhouse",
+   "score": 82,
+   "confidence": 0.9,
+   "why": "The role perfectly aligns with your expertise in building scalable data/AI platforms and workflow automation. It leverages your background in agentic architectures and Python-based orchestration within an enterprise data ecosystem."
+  },
+  {
+   "id": "31dd9fd54b0cb8fa82e106472562c1b7bd264b6e",
+   "title": "Solutions Architect - Digital Native Business (Geo)",
+   "company": "Databricks",
+   "sector": "AI/ML Infra",
+   "company_description": "Databricks: Leading Data and AI Platform for Enterprises\nSkip to main content\nLogin\nWhy Databricks\nDiscover\nFor App Developers\nFor Executives\nFor Startups\nLakehouse Architecture\nDatabricks AI Research\nCustomers\nCustomer Stories\nPartners\nPartner Overview\nExplore the Databricks partner ecosystem\nPartn",
+   "location": "Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania",
+   "salary": "$180,000\n—\n$247,500",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8904745002",
+   "source": "greenhouse",
+   "score": 82,
+   "confidence": 0.9,
+   "why": "This is functionally identical to the previous Databricks listing, matching your background in scalable data infrastructure and agentic system implementation."
+  },
+  {
    "id": "6ebc53b29a359374f7146f59b4b05af3a04547f8",
    "title": "Senior AI Developer",
    "company": "Clickup",
@@ -561,6 +572,20 @@
    "why": "This role is a strong match for the candidate's expertise in Python and agentic architectures, and falls perfectly within the seniority progression for a 4-year professional moving into a Solutions Engineer position."
   },
   {
+   "id": "7ebd76624bf042c97da6963963c30afd2bf6895e",
+   "title": "Senior AI Engineer - Multi-Agent Frameworks",
+   "company": "Clickup",
+   "sector": "Enterprise SaaS/DevTools",
+   "company_description": "ClickUpâ¢ | Maximize productivity â¢ Software, AI, and humans converge\nBrain AI\nProduct\nSolutions\nLearn\nPricing\nEnterprise\nGet a Demo\nLogin\nSign Up\nThe Best AI is\nSoftware to replace all software\nSave money.\nAll Apps, AI, Projects, Chat + 20 more.\nSave time.\nAll humans working together with perfec",
+   "location": "United States",
+   "salary": "$200,000-$250,000",
+   "url": "https://jobs.ashbyhq.com/clickup/b8ff5d05-8158-42bb-8d87-296848a0e99f",
+   "source": "ashby",
+   "score": 85,
+   "confidence": 0.8,
+   "why": "Directly leverages your specialization in agentic architectures and backend Python development."
+  },
+  {
    "id": "58c894520592b3fe36328082af407675924a2bf7",
    "title": "Lead Analytics Engineer - Data Modeling & Quality",
    "company": "Arcadia",
@@ -575,18 +600,32 @@
    "why": "This matches his focus on data quality and modeling. The 'Lead' title is a strong career progression opportunity that aligns with his 4 years of hands-on experience."
   },
   {
-   "id": "934026e764cef15616a756318fdbe0dd00582ec2",
-   "title": "Senior Data Scientist - Risk ML and AI",
-   "company": "Mercury",
+   "id": "5140f0250fda6525ac9f70fdb82caa8ae56fa87e",
+   "title": "Business Operations, Senior Associate",
+   "company": "Coinbase",
    "sector": "Fintech",
-   "company_description": "Online Business Banking For Startups, Small Businesses & Scaling Companies\nMercury logo\nThe logo for Mercury, featuring a circular emblem with abstract, interconnected swirling lines on the left, and the word \"MERCURY\" in clean, uppercase letters to the right.\nProducts\nBusiness Banking\nManage your b",
-   "location": "San Francisco, CA, New York, NY, Portland, OR, or Remote within Canada or United States",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/mercury/jobs/6289483004",
+   "company_description": "Coinbase - Buy and Sell Bitcoin, Ethereum, and more with trust\nSkip to content\nSkip to site index\nEarn up to $2,000 when you buy $50 in crypto¹\nCryptocurrencies\nIndividuals\nTrade\n󰨂\nCrypto\nBuy and sell cryptocurrencies\n󰨈\nPrediction markets\nNew\nTrade on sports, crypto, politics, and more\n󰧶\nDerivatives",
+   "location": "Remote - USA",
+   "salary": "$148,835\n—\n$175,100",
+   "url": "https://www.coinbase.com/careers/positions/7980600?gh_jid=7980600",
    "source": "greenhouse",
    "score": 80,
    "confidence": 0.8,
-   "why": "The focus on Risk ML and AI maps well to the candidate's agentic architecture and quantitative background. The seniority level is appropriate for someone with 4+ years of experience."
+   "why": "Strong fit for Business Operations and strategy in an institutional finance/crypto context."
+  },
+  {
+   "id": "061e71c0d8c0c93e42ba80d96f920a19886a6f16",
+   "title": "Machine Learning Engineer, Core Engineering",
+   "company": "Pinterest",
+   "sector": "Consumer/E-commerce",
+   "company_description": "About Pinterest: Millions of people around the world come to our platform to find creative ideas, dream about new possibilities and plan for memories that will last a lifetime.",
+   "location": "San Francisco, CA, US; Palo Alto, CA, US; Seattle, WA, US; Remote, US",
+   "salary": "$138,905\n—\n$285,982",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=6121450",
+   "source": "greenhouse",
+   "score": 80,
+   "confidence": 0.8,
+   "why": "Excellent scale and technical challenge; aligns with your Python/AI expertise."
   },
   {
    "id": "6935a58007abecd3f2a4f5bd86ef534f7e8f6dbc",
@@ -603,32 +642,32 @@
    "why": "Strong match for Michael's analytics and modeling foundation, though the scope is more focused on applied ML than his current tooling-heavy role."
   },
   {
-   "id": "794e083f32a55da2737a3517079a082fcc13b469",
-   "title": "Senior Data Scientist",
-   "company": "Dataiku",
+   "id": "4fdc0077bcb4d1929bc5e89d83e986576827b024",
+   "title": "Technical Program Manager, Developer Velocity",
+   "company": "Openai",
    "sector": "AI/ML Infra",
-   "company_description": "Product\nSolutions\nStories\nCompany\nSign in\nRequest a demo\nStart trial\nRequest a demo\nThe Platform for AI Success\nPowered by people, orchestration, and governance. Built for enterprise scale.\nRequest a demo\nStart trial\nAI Success\nSee what it takes to go from AI chaos to AI success.\nWatch\n1:49\nAI SUCCE",
-   "location": "United States, Remote",
-   "salary": "$160,000\n—\n$200,000",
-   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6281810004",
-   "source": "greenhouse",
-   "score": 75,
+   "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
+   "location": "San Francisco",
+   "salary": "$207,000-$445,000",
+   "url": "https://jobs.ashbyhq.com/openai/ad958934-fd89-4033-8b13-1a4871d8073c",
+   "source": "ashby",
+   "score": 78,
    "confidence": 0.85,
-   "why": "Strong overlap with your agentic architecture and orchestration experience; the role directly targets AI-focused data engineering solutions."
+   "why": "Your background in building developer tooling directly supports the 'Developer Velocity' mandate. Your experience with CI/CD and automation is a direct match for this platform-engineering focused role."
   },
   {
-   "id": "ad834df9964a38583859f3a655e128d4161791a7",
-   "title": "Solutions Engineer - Commercial (Expansion Sales)",
-   "company": "Tailscale",
+   "id": "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23",
+   "title": "Senior Data Scientist",
+   "company": "15Five",
    "sector": "Enterprise SaaS/DevTools",
-   "company_description": "Tailscale | Secure Connectivity for AI, IoT & Multi-Cloud\nJoin us in San Francisco for TailscaleUp!\nGrab your ticket ->\nBlog\nDocs\nDownload\nContact sales\nPlatform\nMeet Tailscale\nHow Tailscale Works\nWireGuard® for Enterprises\nFeatures\nIntegrations\nDocs\nDownload\nCompare Tailscale\nProducts\nBusiness VPN\n",
-   "location": "Remote (United States)",
-   "salary": "$150,000\n—\n$200,000",
-   "url": "https://job-boards.greenhouse.io/tailscale/jobs/4715836005",
-   "source": "greenhouse",
+   "company_description": "Continuous Performance Management Software | 15Five\nSkip to content\nProducts\nShow submenu for Products\nPRODUCTS\nIntegrated software for running reviews, 1-on-1s, and OKRs\nShow submenu for\nPRODUCTS\nIntegrated software for running reviews, 1-on-1s, and OKRs\nPlatform Overview\nShow submenu for\nPlatform ",
+   "location": "US, Remote",
+   "salary": "$132,500-$170,500",
+   "url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be",
+   "source": "lever",
    "score": 75,
-   "confidence": 0.85,
-   "why": "This role is a high-compensation, fully remote fit that leverages your background in complex technical environments. It is slightly more sales-focused than your ideal, but offers high career growth and aligns with your technical process engineering experience."
+   "confidence": 0.9,
+   "why": "This role leverages your expertise in Python and agentic architectures within a performance management platform. It sits at your seniority level and meets your compensation requirements perfectly."
   },
   {
    "id": "38e0bb8a97439044c0d76ead29892fcfed32b3c5",
@@ -645,60 +684,46 @@
    "why": "The role bridges operational leadership and technical data pipeline management, fitting Michael's background in business analytics automation."
   },
   {
-   "id": "5574c222c5f565b187fad5cd1c76f80de4b5d29b",
-   "title": "Network Operations Engineer, AI Networking",
+   "id": "24c0f28d7a8332a4052f379f38b5d709ccf37cfe",
+   "title": "Solutions Architect - Banking and Capital Markets (FINS)",
+   "company": "Databricks",
+   "sector": "Enterprise SaaS/DevTools",
+   "company_description": "Databricks: Leading Data and AI Platform for Enterprises\nSkip to main content\nLogin\nWhy Databricks\nDiscover\nFor App Developers\nFor Executives\nFor Startups\nLakehouse Architecture\nDatabricks AI Research\nCustomers\nCustomer Stories\nPartners\nPartner Overview\nExplore the Databricks partner ecosystem\nPartn",
+   "location": "New Jersey; New York City, New York; Remote - New York",
+   "salary": "$180,",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002",
+   "source": "greenhouse",
+   "score": 75,
+   "confidence": 0.8,
+   "why": "The focus on agentic architecture and data engineering aligns perfectly with Michael's background in automation frameworks. It represents an ideal growth opportunity into a high-impact technical consulting role."
+  },
+  {
+   "id": "800fe39000fc42a03dc1ddfbac117e130d04f072",
+   "title": "Technical Program Manager, Model Deployment & Capacity",
    "company": "Openai",
    "sector": "AI/ML Infra",
    "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
    "location": "San Francisco",
-   "salary": "$157,000-$302,000",
-   "url": "https://jobs.ashbyhq.com/openai/bbad4315-1f13-4b2f-b595-cf1287274f2f",
+   "salary": "$207,000-$445,000",
+   "url": "https://jobs.ashbyhq.com/openai/58c28108-5bc6-449d-8461-9274f5abd7e6",
    "source": "ashby",
    "score": 75,
    "confidence": 0.8,
-   "why": "Requires 5 years, but fits your background in network operations and system automation."
+   "why": "Strong overlap with your skills in building agentic systems and high-throughput automation. The role requires the exact type of technical rigor you possess in infrastructure/pipeline development."
   },
   {
-   "id": "566b99d7b98360783cd040b4c6d4587ec84bc9a3",
+   "id": "72753902bc7646062eaff69223f9134a8e61afeb",
    "title": "Senior Data Scientist",
    "company": "Wrike",
    "sector": "Enterprise SaaS/DevTools",
    "company_description": "AI-powered enterprise work management software | Wrike\nFor the fourth consecutive year, Wrike was named a Leader in the 2026 Gartner® Magic Quadrant™ for Collaborative Work Management.\nRead the report\n.\nProducts\nGet more with Wrike AI\nAI overview\nDiscover AI-powered work management.\nAI agents\nExecut",
-   "location": "Estonia - Remote",
+   "location": "Lithuania - Remote",
    "salary": null,
-   "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4765346005",
    "source": "greenhouse",
-   "score": 75,
-   "confidence": 0.8,
-   "why": "This is a strong match for the candidate's skills in automation and agentic architectures. The role aligns with the 4-year experience mark, though the lack of salary transparency requires verification to ensure it meets the $130k floor."
-  },
-  {
-   "id": "240ebaa5747d601cbbdf500212e33d342a7748e0",
-   "title": "Applied AI Engineer, Enterprise",
-   "company": "Anthropic",
-   "sector": "AI/ML Infra",
-   "company_description": "Anthropics Technology Ltd | World Leaders in AI Innovation\nA WORLD LEADER IN\nAI IMAGE EDITING\nWHAT WE DO\nAt Anthropics, we harness the power of AI to\nrevolutionize digital creativity\nand personal expression. Specializing in cutting-edge photo editing software, we empower users to bring their visions",
-   "location": "San Francisco, CA | New York City, NY",
-   "salary": "$200,000\n—\n$320,000",
-   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5057647008",
-   "source": "greenhouse",
-   "score": 75,
-   "confidence": 0.75,
-   "why": "This role is a technical-consultative blend that perfectly utilizes the candidate's background in AI implementation and REST API development for Enterprise SaaS."
-  },
-  {
-   "id": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
-   "title": "Sr. Analytics Engineer - R&D",
-   "company": "Fivetran",
-   "sector": "Enterprise SaaS/DevTools",
-   "company_description": "Fivetran | Automated data movement platform\nProduct\nPlatform Capabilities\nPlatform overview\nA single platform for all your data movement needs\nTransformations\nAccelerate insights with automated transformations\nSecurity\nRigorous, built-in security to move data with peace of mind\nGovernance\nKnow, prot",
-   "location": "PHL - Remote",
-   "salary": null,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8221933003",
-   "source": "greenhouse",
-   "score": 75,
-   "confidence": 0.7,
-   "why": "Fivetran's core business of data movement and pipelines directly aligns with the candidate's experience in Python-based orchestration. Missing salary info is a risk, but the technical fit is high."
+   "score": 72,
+   "confidence": 0.85,
+   "why": "This is a direct fit for your current 4-year tenure and your dual competency in analytical modeling and automated workflows. It utilizes your quantitative background within an enterprise SaaS framework."
   },
   {
    "id": "95510b8a5c64c4d866feed34e33d1717a8d1d8ea",
@@ -729,34 +754,6 @@
    "why": "Safety-focused data science/engineering role. Fits your desire for high-impact work, though specific Domain knowledge might be the primary hurdle."
   },
   {
-   "id": "11259bf9ab844215a04aef5e131f66a576e8f550",
-   "title": "Implementation Engineer, Observe",
-   "company": "Snowflake",
-   "sector": "AI/ML Infra",
-   "company_description": "Snowflake AI Data Cloud\nSkip to content\nSnowflake World Tour hits your city\nSee how leading teams deploy agents at scale. Find a stop near you.\nRegister free\nProduct\nSolutions\nWhy Snowflake\nResources\nDevelopers\nPricing\nLanguage\nLanguages\nEnglish\n日本語\n한국어\n中文（简体）\nPortuguês\nDeutsch\nFrançais\nEspañol\nItal",
-   "location": "US-CO-Remote",
-   "salary": "$119,000-$156,400",
-   "url": "https://jobs.ashbyhq.com/snowflake/7e7eb6a8-fc30-46dd-b9d7-c881447b04c9",
-   "source": "ashby",
-   "score": 65,
-   "confidence": 0.7,
-   "why": "Technology fit is strong regarding agentic AI, but the salary range barely meets the minimum threshold. It is a technical consulting role, which differs slightly from the core internal tool-building focus."
-  },
-  {
-   "id": "c62f70b9d59b02478f241b5b6a8325c0fd129fdf",
-   "title": "Revenue Operations Manager",
-   "company": "Fivetran",
-   "sector": "Enterprise SaaS/DevTools",
-   "company_description": "Fivetran | Automated data movement platform\nProduct\nPlatform Capabilities\nPlatform overview\nA single platform for all your data movement needs\nTransformations\nAccelerate insights with automated transformations\nSecurity\nRigorous, built-in security to move data with peace of mind\nGovernance\nKnow, prot",
-   "location": "Remote, California, United States, AMER",
-   "salary": null,
-   "url": "https://www.fivetran.com/careers/job?gh_jid=8235735003",
-   "source": "greenhouse",
-   "score": 65,
-   "confidence": 0.7,
-   "why": "The role aligns well with the candidate's background in workflow automation and data movement. Compensation is missing and not confirmed to meet the $130k threshold, which is a significant risk factor."
-  },
-  {
    "id": "00c591d97c8099fb9df282b5747217fd45df91f7",
    "title": "Senior Technical Program Manager, GPU Infrastructure & Capacity Management",
    "company": "Cohere",
@@ -783,20 +780,6 @@
    "score": 45,
    "confidence": 0.85,
    "why": "The compensation range is at the floor of the candidate's requirements, and the role lacks the technical depth suitable for someone with agentic architecture experience. It is a step down in technical complexity given the candidate's background in developer tooling."
-  },
-  {
-   "id": "7cf99af68ac5d4fb68367636d2eb896cb94e2160",
-   "title": "Applied AI Architect, Government",
-   "company": "Openai",
-   "sector": "Government/Public Sector",
-   "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
-   "location": "Washington, DC",
-   "salary": "$234,000-$335,000",
-   "url": "https://jobs.ashbyhq.com/openai/6882c919-600e-43c8-92f9-803d4eb3bcd2",
-   "source": "ashby",
-   "score": 45,
-   "confidence": 0.8,
-   "why": "While the technology stack and agentic architecture experience are highly relevant, the role title and domain suggest a scope beyond 4 years of experience. High salary meets the constraint, but it is a potential reach."
   },
   {
    "id": "5a58ec7efed0dc3be10a05aa69d5904817181f78",
@@ -869,34 +852,6 @@
    "why": "Strong technical alignment, but the posting requires on-site presence in San Francisco, which violates your remote-only constraint."
   },
   {
-   "id": "28ecd301c6f7a2416ab8d2f7f2f934d5cd2a0c86",
-   "title": "Security Operations Analyst II",
-   "company": "AlphaSense",
-   "sector": "Enterprise SaaS/DevTools",
-   "company_description": "AlphaSense | Market Intelligence and Search Platform\nSkip to content\nPlatform\nPlatform\nThe AlphaSense Platform\nExplore features, tools, and workflows\nSuperAnalyst\nAlphaSense's always-on AI agent\nPowerPoint and Excel Add-Ins\nThe power of AlphaSense in MS Office\nConnectors\nConnect your apps to AlphaSe",
-   "location": "Remote - United States",
-   "salary": null,
-   "url": "https://job-boards.greenhouse.io/alphasense/jobs/8983429002",
-   "source": "greenhouse",
-   "score": 40,
-   "confidence": 0.8,
-   "why": "This is a 'Level II' analyst role that likely falls below the candidate's current professional level and seniority expectation of a 'Senior' or 'Lead' role."
-  },
-  {
-   "id": "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793",
-   "title": "Data Scientist, Integrity",
-   "company": "Openai",
-   "sector": "AI/ML Infra",
-   "company_description": "OpenAI | Research & Deployment\nSkip to main content\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nLog in\nTry ChatGPT\n(opens in a new window)\nResearch\nProducts\nBusiness\nDevelopers\nCompany\nFoundation\n(opens in a new window)\nTry ChatGPT\n(opens in a new window)\nLogin\nO",
-   "location": "San Francisco",
-   "salary": "$265,000-$380,000",
-   "url": "https://jobs.ashbyhq.com/openai/f6cada21-0f54-4d8a-884e-e3c64edd4789",
-   "source": "ashby",
-   "score": 40,
-   "confidence": 0.7,
-   "why": "While your technical stack (Python/SQL) is strong, this role is location-restricted to San Francisco and requires deeper data science expertise than your current profile."
-  },
-  {
    "id": "81085dd6169c3aafd8f549c136411ef38e272900",
    "title": "Manager, Solutions Architect",
    "company": "Baseten",
@@ -928,26 +883,68 @@
  "edges": [
   {
    "skill": "python",
-   "job": "01c3e3b9ba1d3094a6a502377cc4a417bbd31f13",
+   "job": "a70c02ad24b666661124b734e541d02df99408a2",
    "weight": 1.0,
    "missing": false
   },
   {
    "skill": "sql",
-   "job": "01c3e3b9ba1d3094a6a502377cc4a417bbd31f13",
+   "job": "a70c02ad24b666661124b734e541d02df99408a2",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "agentic architecture",
+   "job": "a70c02ad24b666661124b734e541d02df99408a2",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "a70c02ad24b666661124b734e541d02df99408a2",
+   "weight": 0.64,
+   "missing": false
+  },
+  {
+   "skill": "git",
+   "job": "a70c02ad24b666661124b734e541d02df99408a2",
+   "weight": 0.52,
+   "missing": false
+  },
+  {
+   "skill": "ci cd pipelines",
+   "job": "a70c02ad24b666661124b734e541d02df99408a2",
+   "weight": 0.4,
+   "missing": false
+  },
+  {
+   "skill": "python",
+   "job": "6960211798bc9bde70aec7602682922d1c94d241",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "sql",
+   "job": "6960211798bc9bde70aec7602682922d1c94d241",
    "weight": 0.88,
    "missing": false
   },
   {
    "skill": "data modeling",
-   "job": "01c3e3b9ba1d3094a6a502377cc4a417bbd31f13",
+   "job": "6960211798bc9bde70aec7602682922d1c94d241",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "workflow automation",
-   "job": "01c3e3b9ba1d3094a6a502377cc4a417bbd31f13",
+   "skill": "ci cd pipelines",
+   "job": "6960211798bc9bde70aec7602682922d1c94d241",
    "weight": 0.64,
+   "missing": false
+  },
+  {
+   "skill": "git",
+   "job": "6960211798bc9bde70aec7602682922d1c94d241",
+   "weight": 0.52,
    "missing": false
   },
   {
@@ -1030,103 +1027,73 @@
   },
   {
    "skill": "python",
-   "job": "541ee1a6f8c3e95258b4cf7b448b3715dac4a877",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "workflow automation",
-   "job": "541ee1a6f8c3e95258b4cf7b448b3715dac4a877",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "rest api development",
-   "job": "541ee1a6f8c3e95258b4cf7b448b3715dac4a877",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "agentic architecture",
-   "job": "541ee1a6f8c3e95258b4cf7b448b3715dac4a877",
-   "weight": 0.64,
-   "missing": false
-  },
-  {
-   "skill": "python",
-   "job": "f27c3f07c6c8a3867d93281f5951f13f03130f76",
+   "job": "75c35f51c5b63b69e626def7d3097b44a1aeaa22",
    "weight": 1.0,
    "missing": false
   },
   {
    "skill": "agentic architecture",
-   "job": "f27c3f07c6c8a3867d93281f5951f13f03130f76",
+   "job": "75c35f51c5b63b69e626def7d3097b44a1aeaa22",
    "weight": 0.88,
    "missing": false
   },
   {
    "skill": "rest api development",
-   "job": "f27c3f07c6c8a3867d93281f5951f13f03130f76",
+   "job": "75c35f51c5b63b69e626def7d3097b44a1aeaa22",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "kubernetes openshift",
-   "job": "f27c3f07c6c8a3867d93281f5951f13f03130f76",
-   "weight": 0.64,
-   "missing": false
-  },
-  {
-   "skill": "ghost-machine learning operations",
-   "job": "f27c3f07c6c8a3867d93281f5951f13f03130f76",
-   "weight": 0.5,
-   "missing": true
-  },
-  {
    "skill": "python",
-   "job": "feb1c74ff4f9f700f40c8c886b388195d1fc6a13",
+   "job": "249e96a7bf74197529a11e83f82cf4524ea6fb3f",
    "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "sql",
-   "job": "feb1c74ff4f9f700f40c8c886b388195d1fc6a13",
-   "weight": 0.88,
    "missing": false
   },
   {
    "skill": "workflow automation",
-   "job": "feb1c74ff4f9f700f40c8c886b388195d1fc6a13",
+   "job": "249e96a7bf74197529a11e83f82cf4524ea6fb3f",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "agentic architecture",
+   "job": "249e96a7bf74197529a11e83f82cf4524ea6fb3f",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "data modeling",
-   "job": "feb1c74ff4f9f700f40c8c886b388195d1fc6a13",
+   "skill": "rest api development",
+   "job": "249e96a7bf74197529a11e83f82cf4524ea6fb3f",
    "weight": 0.64,
    "missing": false
   },
   {
-   "skill": "ghost-capacity planning metrics",
-   "job": "feb1c74ff4f9f700f40c8c886b388195d1fc6a13",
-   "weight": 0.5,
-   "missing": true
-  },
-  {
-   "skill": "rest api development",
-   "job": "80773a26f3fbf0785f445b95aebd0db634010d1f",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "sql",
-   "job": "80773a26f3fbf0785f445b95aebd0db634010d1f",
-   "weight": 0.76,
+   "skill": "ci cd pipelines",
+   "job": "249e96a7bf74197529a11e83f82cf4524ea6fb3f",
+   "weight": 0.52,
    "missing": false
   },
   {
    "skill": "python",
-   "job": "80773a26f3fbf0785f445b95aebd0db634010d1f",
+   "job": "52c5b49e186a7a22d573c1e9677737876e252971",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "workflow automation",
+   "job": "52c5b49e186a7a22d573c1e9677737876e252971",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "agentic architecture",
+   "job": "52c5b49e186a7a22d573c1e9677737876e252971",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "52c5b49e186a7a22d573c1e9677737876e252971",
    "weight": 0.64,
    "missing": false
   },
@@ -1186,74 +1153,98 @@
   },
   {
    "skill": "python",
-   "job": "e0f2b97f5318dfcda2b31656553f62b3e3e6f5f8",
+   "job": "6f2d4ea474d3297180d1f7ead615d786008a12cb",
    "weight": 1.0,
    "missing": false
   },
   {
    "skill": "sql",
-   "job": "e0f2b97f5318dfcda2b31656553f62b3e3e6f5f8",
+   "job": "6f2d4ea474d3297180d1f7ead615d786008a12cb",
    "weight": 0.88,
    "missing": false
   },
   {
    "skill": "data modeling",
-   "job": "e0f2b97f5318dfcda2b31656553f62b3e3e6f5f8",
+   "job": "6f2d4ea474d3297180d1f7ead615d786008a12cb",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "ci cd pipelines",
-   "job": "e0f2b97f5318dfcda2b31656553f62b3e3e6f5f8",
+   "skill": "rest api development",
+   "job": "e72dabcc9801e616cf3daaf590cc3181871a02f6",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "python",
+   "job": "e72dabcc9801e616cf3daaf590cc3181871a02f6",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "workflow automation",
+   "job": "e72dabcc9801e616cf3daaf590cc3181871a02f6",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "data modeling",
+   "job": "e72dabcc9801e616cf3daaf590cc3181871a02f6",
    "weight": 0.64,
    "missing": false
   },
   {
    "skill": "python",
-   "job": "5f8ca320d821126534d88fb018de186dbc914fb5",
+   "job": "152f55197d2c3e0853b8e9acec4fac7a7a5608a0",
    "weight": 1.0,
    "missing": false
   },
   {
    "skill": "rest api development",
-   "job": "5f8ca320d821126534d88fb018de186dbc914fb5",
+   "job": "152f55197d2c3e0853b8e9acec4fac7a7a5608a0",
    "weight": 0.88,
    "missing": false
   },
   {
-   "skill": "kubernetes openshift",
-   "job": "5f8ca320d821126534d88fb018de186dbc914fb5",
+   "skill": "agentic architecture",
+   "job": "152f55197d2c3e0853b8e9acec4fac7a7a5608a0",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "agentic architecture",
-   "job": "5f8ca320d821126534d88fb018de186dbc914fb5",
+   "skill": "ci cd pipelines",
+   "job": "152f55197d2c3e0853b8e9acec4fac7a7a5608a0",
    "weight": 0.64,
    "missing": false
   },
   {
    "skill": "python",
-   "job": "19bc4163728fbdfbbf97262eb950f61a4fd19af6",
+   "job": "6525c735f1708a16242a0e0b12f34cf4663c073d",
    "weight": 1.0,
    "missing": false
   },
   {
-   "skill": "sql",
-   "job": "19bc4163728fbdfbbf97262eb950f61a4fd19af6",
+   "skill": "rest api development",
+   "job": "6525c735f1708a16242a0e0b12f34cf4663c073d",
    "weight": 0.88,
    "missing": false
   },
   {
-   "skill": "data modeling",
-   "job": "19bc4163728fbdfbbf97262eb950f61a4fd19af6",
+   "skill": "agentic architecture",
+   "job": "6525c735f1708a16242a0e0b12f34cf4663c073d",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "workflow automation",
-   "job": "19bc4163728fbdfbbf97262eb950f61a4fd19af6",
-   "weight": 0.64,
+   "skill": "requirements gathering",
+   "job": "9fce091ae879275fc8320bc73d265a65fdbeae00",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "9fce091ae879275fc8320bc73d265a65fdbeae00",
+   "weight": 0.76,
    "missing": false
   },
   {
@@ -1409,6 +1400,54 @@
   {
    "skill": "data modeling",
    "job": "c0c841aecc3923a92ae470aab5ee49c76d298a68",
+   "weight": 0.64,
+   "missing": false
+  },
+  {
+   "skill": "python",
+   "job": "5ce99aa29836908d97610074bc5572e07ba068c5",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "sql",
+   "job": "5ce99aa29836908d97610074bc5572e07ba068c5",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "data modeling",
+   "job": "5ce99aa29836908d97610074bc5572e07ba068c5",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "5ce99aa29836908d97610074bc5572e07ba068c5",
+   "weight": 0.64,
+   "missing": false
+  },
+  {
+   "skill": "python",
+   "job": "31dd9fd54b0cb8fa82e106472562c1b7bd264b6e",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "sql",
+   "job": "31dd9fd54b0cb8fa82e106472562c1b7bd264b6e",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "data modeling",
+   "job": "31dd9fd54b0cb8fa82e106472562c1b7bd264b6e",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "31dd9fd54b0cb8fa82e106472562c1b7bd264b6e",
    "weight": 0.64,
    "missing": false
   },
@@ -1479,6 +1518,30 @@
    "missing": true
   },
   {
+   "skill": "python",
+   "job": "7ebd76624bf042c97da6963963c30afd2bf6895e",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "workflow automation",
+   "job": "7ebd76624bf042c97da6963963c30afd2bf6895e",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "7ebd76624bf042c97da6963963c30afd2bf6895e",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "agentic architecture",
+   "job": "7ebd76624bf042c97da6963963c30afd2bf6895e",
+   "weight": 0.64,
+   "missing": false
+  },
+  {
    "skill": "sql",
    "job": "58c894520592b3fe36328082af407675924a2bf7",
    "weight": 1.0,
@@ -1509,32 +1572,32 @@
    "missing": true
   },
   {
+   "skill": "data modeling",
+   "job": "5140f0250fda6525ac9f70fdb82caa8ae56fa87e",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "requirements gathering",
+   "job": "5140f0250fda6525ac9f70fdb82caa8ae56fa87e",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
    "skill": "python",
-   "job": "934026e764cef15616a756318fdbe0dd00582ec2",
+   "job": "061e71c0d8c0c93e42ba80d96f920a19886a6f16",
    "weight": 1.0,
    "missing": false
   },
   {
    "skill": "sql",
-   "job": "934026e764cef15616a756318fdbe0dd00582ec2",
+   "job": "061e71c0d8c0c93e42ba80d96f920a19886a6f16",
    "weight": 0.88,
    "missing": false
   },
   {
-   "skill": "quantitative analytics",
-   "job": "934026e764cef15616a756318fdbe0dd00582ec2",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "agentic architecture",
-   "job": "934026e764cef15616a756318fdbe0dd00582ec2",
-   "weight": 0.64,
-   "missing": false
-  },
-  {
-   "skill": "ghost-machine learning deep production experience",
-   "job": "934026e764cef15616a756318fdbe0dd00582ec2",
+   "skill": "ghost-machine learning engineering platforms",
+   "job": "061e71c0d8c0c93e42ba80d96f920a19886a6f16",
    "weight": 0.5,
    "missing": true
   },
@@ -1570,43 +1633,55 @@
   },
   {
    "skill": "python",
-   "job": "794e083f32a55da2737a3517079a082fcc13b469",
+   "job": "4fdc0077bcb4d1929bc5e89d83e986576827b024",
    "weight": 1.0,
    "missing": false
   },
   {
-   "skill": "agentic architecture",
-   "job": "794e083f32a55da2737a3517079a082fcc13b469",
+   "skill": "ci cd pipelines",
+   "job": "4fdc0077bcb4d1929bc5e89d83e986576827b024",
    "weight": 0.88,
    "missing": false
   },
   {
    "skill": "workflow automation",
-   "job": "794e083f32a55da2737a3517079a082fcc13b469",
+   "job": "4fdc0077bcb4d1929bc5e89d83e986576827b024",
    "weight": 0.76,
    "missing": false
   },
   {
-   "skill": "ghost-machine learning specific experience",
-   "job": "794e083f32a55da2737a3517079a082fcc13b469",
-   "weight": 0.5,
-   "missing": true
+   "skill": "kubernetes openshift",
+   "job": "4fdc0077bcb4d1929bc5e89d83e986576827b024",
+   "weight": 0.64,
+   "missing": false
   },
   {
-   "skill": "rest api development",
-   "job": "ad834df9964a38583859f3a655e128d4161791a7",
+   "skill": "python",
+   "job": "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23",
    "weight": 1.0,
    "missing": false
   },
   {
-   "skill": "ghost-customer facing technical presentation",
-   "job": "ad834df9964a38583859f3a655e128d4161791a7",
-   "weight": 0.5,
-   "missing": true
+   "skill": "sql",
+   "job": "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23",
+   "weight": 0.88,
+   "missing": false
   },
   {
-   "skill": "ghost-sales engineering discovery methodology",
-   "job": "ad834df9964a38583859f3a655e128d4161791a7",
+   "skill": "agentic architecture",
+   "job": "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "ci cd pipelines",
+   "job": "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23",
+   "weight": 0.64,
+   "missing": false
+  },
+  {
+   "skill": "ghost-data science statistical modeling specific frameworks",
+   "job": "6fa66ce45e2ae9cd4cab9c05d4ba8f4200e12b23",
    "weight": 0.5,
    "missing": true
   },
@@ -1636,104 +1711,74 @@
   },
   {
    "skill": "python",
-   "job": "5574c222c5f565b187fad5cd1c76f80de4b5d29b",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "ci cd pipelines",
-   "job": "5574c222c5f565b187fad5cd1c76f80de4b5d29b",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "workflow automation",
-   "job": "5574c222c5f565b187fad5cd1c76f80de4b5d29b",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "ghost-network engineering",
-   "job": "5574c222c5f565b187fad5cd1c76f80de4b5d29b",
-   "weight": 0.5,
-   "missing": true
-  },
-  {
-   "skill": "python",
-   "job": "566b99d7b98360783cd040b4c6d4587ec84bc9a3",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "workflow automation",
-   "job": "566b99d7b98360783cd040b4c6d4587ec84bc9a3",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "agentic architecture",
-   "job": "566b99d7b98360783cd040b4c6d4587ec84bc9a3",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "ci cd pipelines",
-   "job": "566b99d7b98360783cd040b4c6d4587ec84bc9a3",
-   "weight": 0.64,
-   "missing": false
-  },
-  {
-   "skill": "ghost-machine learning engineering",
-   "job": "566b99d7b98360783cd040b4c6d4587ec84bc9a3",
-   "weight": 0.5,
-   "missing": true
-  },
-  {
-   "skill": "python",
-   "job": "240ebaa5747d601cbbdf500212e33d342a7748e0",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "rest api development",
-   "job": "240ebaa5747d601cbbdf500212e33d342a7748e0",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "python",
-   "job": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
+   "job": "24c0f28d7a8332a4052f379f38b5d709ccf37cfe",
    "weight": 1.0,
    "missing": false
   },
   {
    "skill": "sql",
-   "job": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
+   "job": "24c0f28d7a8332a4052f379f38b5d709ccf37cfe",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "agentic architecture",
+   "job": "24c0f28d7a8332a4052f379f38b5d709ccf37cfe",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "rest api development",
+   "job": "24c0f28d7a8332a4052f379f38b5d709ccf37cfe",
+   "weight": 0.64,
+   "missing": false
+  },
+  {
+   "skill": "python",
+   "job": "800fe39000fc42a03dc1ddfbac117e130d04f072",
+   "weight": 1.0,
+   "missing": false
+  },
+  {
+   "skill": "kubernetes openshift",
+   "job": "800fe39000fc42a03dc1ddfbac117e130d04f072",
    "weight": 0.88,
    "missing": false
   },
   {
    "skill": "workflow automation",
-   "job": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
+   "job": "800fe39000fc42a03dc1ddfbac117e130d04f072",
    "weight": 0.76,
    "missing": false
   },
   {
    "skill": "ci cd pipelines",
-   "job": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
+   "job": "800fe39000fc42a03dc1ddfbac117e130d04f072",
    "weight": 0.64,
    "missing": false
   },
   {
-   "skill": "data modeling",
-   "job": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
-   "weight": 0.52,
+   "skill": "python",
+   "job": "72753902bc7646062eaff69223f9134a8e61afeb",
+   "weight": 1.0,
    "missing": false
   },
   {
-   "skill": "git",
-   "job": "c07eec329ce67a347aa179f9397b3d4f7af1514f",
-   "weight": 0.4,
+   "skill": "sql",
+   "job": "72753902bc7646062eaff69223f9134a8e61afeb",
+   "weight": 0.88,
+   "missing": false
+  },
+  {
+   "skill": "quantitative analytics",
+   "job": "72753902bc7646062eaff69223f9134a8e61afeb",
+   "weight": 0.76,
+   "missing": false
+  },
+  {
+   "skill": "data modeling",
+   "job": "72753902bc7646062eaff69223f9134a8e61afeb",
+   "weight": 0.64,
    "missing": false
   },
   {
@@ -1791,54 +1836,6 @@
    "missing": false
   },
   {
-   "skill": "python",
-   "job": "11259bf9ab844215a04aef5e131f66a576e8f550",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "workflow automation",
-   "job": "11259bf9ab844215a04aef5e131f66a576e8f550",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "agentic architecture",
-   "job": "11259bf9ab844215a04aef5e131f66a576e8f550",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "requirements gathering",
-   "job": "11259bf9ab844215a04aef5e131f66a576e8f550",
-   "weight": 0.64,
-   "missing": false
-  },
-  {
-   "skill": "workflow automation",
-   "job": "c62f70b9d59b02478f241b5b6a8325c0fd129fdf",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "data modeling",
-   "job": "c62f70b9d59b02478f241b5b6a8325c0fd129fdf",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "rest api development",
-   "job": "c62f70b9d59b02478f241b5b6a8325c0fd129fdf",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "ghost-revenue operations strategy",
-   "job": "c62f70b9d59b02478f241b5b6a8325c0fd129fdf",
-   "weight": 0.5,
-   "missing": true
-  },
-  {
    "skill": "requirements gathering",
    "job": "00c591d97c8099fb9df282b5747217fd45df91f7",
    "weight": 1.0,
@@ -1885,30 +1882,6 @@
    "job": "dd236ab0dd2e7a70fd4109a7c0d6006c4acd8811",
    "weight": 0.76,
    "missing": false
-  },
-  {
-   "skill": "python",
-   "job": "7cf99af68ac5d4fb68367636d2eb896cb94e2160",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "rest api development",
-   "job": "7cf99af68ac5d4fb68367636d2eb896cb94e2160",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "agentic architecture",
-   "job": "7cf99af68ac5d4fb68367636d2eb896cb94e2160",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "ghost-public sector deployment experience",
-   "job": "7cf99af68ac5d4fb68367636d2eb896cb94e2160",
-   "weight": 0.5,
-   "missing": true
   },
   {
    "skill": "python",
@@ -2023,60 +1996,6 @@
    "job": "ac4fec408bf7b613b982ddb2f60d272518152b42",
    "weight": 0.64,
    "missing": false
-  },
-  {
-   "skill": "python",
-   "job": "28ecd301c6f7a2416ab8d2f7f2f934d5cd2a0c86",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "sql",
-   "job": "28ecd301c6f7a2416ab8d2f7f2f934d5cd2a0c86",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "workflow automation",
-   "job": "28ecd301c6f7a2416ab8d2f7f2f934d5cd2a0c86",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "agentic architecture",
-   "job": "28ecd301c6f7a2416ab8d2f7f2f934d5cd2a0c86",
-   "weight": 0.64,
-   "missing": false
-  },
-  {
-   "skill": "python",
-   "job": "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793",
-   "weight": 1.0,
-   "missing": false
-  },
-  {
-   "skill": "sql",
-   "job": "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793",
-   "weight": 0.88,
-   "missing": false
-  },
-  {
-   "skill": "data modeling",
-   "job": "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793",
-   "weight": 0.76,
-   "missing": false
-  },
-  {
-   "skill": "ghost-machine learning engineering",
-   "job": "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793",
-   "weight": 0.5,
-   "missing": true
-  },
-  {
-   "skill": "ghost-statistical modeling",
-   "job": "2adf89b5e871b9d5a5135edf1c4e4ddc77f28793",
-   "weight": 0.5,
-   "missing": true
   },
   {
    "skill": "python",
