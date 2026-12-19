@@ -65,28 +65,6 @@
   "heuristic": false,
   "scored_at": "2026-10-01T17:27:49.349407+00:00"
  },
- "9fce091ae879275fc8320bc73d265a65fdbeae00": {
-  "profile_version": "2bac36e73a58",
-  "match_score": 85,
-  "confidence": 0.9,
-  "why": "Solid alignment with technical consulting for financial infrastructure.",
-  "seniority_fit": "target",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [
-   "Process Optimization",
-   "Requirements Gathering",
-   "REST API Development"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Quantify impact on customer revenue/growth.",
-   "Highlight technical autonomy."
-  ],
-  "sector": "Fintech",
-  "prefilter": 0.514,
-  "heuristic": false,
-  "scored_at": "2026-10-01T17:27:49.349407+00:00"
- },
  "fa8edc60e0238dde4311120dc4a7b442d1114f5a": {
   "profile_version": "c5530a45c8f8",
   "match_score": 85,
@@ -1041,29 +1019,6 @@
   "heuristic": false,
   "scored_at": "2026-11-05T18:54:33.437848+00:00"
  },
- "5de0be6c09550471e74bbfb2743ef380a9eacf07": {
-  "profile_version": "156a74411f2c",
-  "match_score": 35,
-  "confidence": 0.8,
-  "why": "This is a product management role rather than an engineering or analytics role, misaligned with the candidate's core building skills. While it touches on internal tooling, it lacks the technical depth and hands-on development the candidate seeks.",
-  "seniority_fit": "stretch",
-  "role_family": "Technical Strategy & Product",
-  "matched_skills": [
-   "Workflow Automation"
-  ],
-  "missing_skills": [
-   "Product Management",
-   "Stakeholder Management"
-  ],
-  "resume_suggestions": [
-   "If interested in PM, highlight experience in requirements gathering and cross-team collaboration.",
-   "Emphasize impact on end-user workflow efficiency."
-  ],
-  "sector": "Media/Gaming",
-  "prefilter": 0.5153,
-  "heuristic": false,
-  "scored_at": "2026-11-06T18:10:54.544617+00:00"
- },
  "5bb19380edb33d76a6adbd88a6067ba443430bd6": {
   "profile_version": "156a74411f2c",
   "match_score": 40,
@@ -1818,27 +1773,6 @@
   "heuristic": false,
   "scored_at": "2026-12-12T04:24:40.150536+00:00"
  },
- "d5e30045769e063d106ad963f8704437e0b24db3": {
-  "profile_version": "156a74411f2c",
-  "match_score": 75,
-  "confidence": 0.7,
-  "why": "The focus on AI-powered enterprise automation is a great match for your agentic architecture expertise, though the 6-year experience requirement is a slight stretch.",
-  "seniority_fit": "stretch",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "Workflow Automation"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Focus heavily on your agentic architecture projects to align with their LLM-driven platform.",
-   "Quantify your automation impact to bridge the 2-year experience gap."
-  ],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.4945,
-  "heuristic": false,
-  "scored_at": "2026-12-14T02:34:57.164134+00:00"
- },
  "24c0f28d7a8332a4052f379f38b5d709ccf37cfe": {
   "profile_version": "156a74411f2c",
   "match_score": 75,
@@ -1978,29 +1912,6 @@
   ],
   "sector": "AI/ML Infra",
   "prefilter": 0.5465,
-  "heuristic": false,
-  "scored_at": "2026-12-16T20:22:53.859025+00:00"
- },
- "0e47e5610abc0d9c857129f28981ed077d17e328": {
-  "profile_version": "156a74411f2c",
-  "match_score": 60,
-  "confidence": 0.8,
-  "why": "This role is a solid match for your requirements gathering and business analysis skills, though it is less focused on your core strength of technical engineering.",
-  "seniority_fit": "target",
-  "role_family": "Business & Data Analytics",
-  "matched_skills": [
-   "SQL",
-   "Requirements Gathering"
-  ],
-  "missing_skills": [
-   "Identity and Access Management (IAM) domain knowledge"
-  ],
-  "resume_suggestions": [
-   "Frame your technical background as a benefit for bridging the gap between security teams and engineering.",
-   "Focus on your experience with system architecture documentation."
-  ],
-  "sector": "Healthcare",
-  "prefilter": 0.516,
   "heuristic": false,
   "scored_at": "2026-12-16T20:22:53.859025+00:00"
  },
@@ -2190,27 +2101,96 @@
   "heuristic": false,
   "scored_at": "2026-12-18T16:52:15.375146+00:00"
  },
- "72753902bc7646062eaff69223f9134a8e61afeb": {
+ "ae9439127dea779ed1212db21d91ad05aad6dd4c": {
   "profile_version": "156a74411f2c",
-  "match_score": 72,
-  "confidence": 0.85,
-  "why": "This is a direct fit for your current 4-year tenure and your dual competency in analytical modeling and automated workflows. It utilizes your quantitative background within an enterprise SaaS framework.",
+  "match_score": 88,
+  "confidence": 0.9,
+  "why": "The role perfectly aligns with the candidate's expertise in pipeline orchestration and data modeling, meeting both compensation and remote constraints. It offers a clear step into a specialized engineering focus that matches the candidate's professional level.",
   "seniority_fit": "target",
   "role_family": "Analytics & Data Engineering",
   "matched_skills": [
-   "Python",
    "SQL",
-   "Quantitative Analytics",
    "Data Modeling"
   ],
-  "missing_skills": [],
+  "missing_skills": [
+   "dbt",
+   "Snowflake"
+  ],
   "resume_suggestions": [
-   "Highlight your contributions to building AI-powered work management or automation features.",
-   "Ensure your experience with collaborative tools and internal workflows is prominently featured."
+   "Highlight experience with data transformation layers and schema design.",
+   "Emphasize past projects involving BI integration and dashboard automation."
+  ],
+  "sector": "Other",
+  "prefilter": 0.5299,
+  "heuristic": false,
+  "scored_at": "2026-12-19T15:59:17.798025+00:00"
+ },
+ "f0673afb00acb1c36a533af1c7650c634fb7e3bc": {
+  "profile_version": "156a74411f2c",
+  "match_score": 35,
+  "confidence": 0.95,
+  "why": "The compensation falls well below the $130,000 threshold ($81.94/hr equals roughly $170k annualized, but is often billed as a contractor rate without benefits, failing the strict threshold test). The role is also purely analytical, lacking the technical automation focus the candidate excels in.",
+  "seniority_fit": "below",
+  "role_family": "Business & Data Analytics",
+  "matched_skills": [
+   "SQL",
+   "Requirements Gathering"
+  ],
+  "missing_skills": [
+   "Revenue Cycle Management"
+  ],
+  "resume_suggestions": [
+   "Not recommended due to compensation risk and lack of technical depth."
+  ],
+  "sector": "Healthcare",
+  "prefilter": 0.5079,
+  "heuristic": false,
+  "scored_at": "2026-12-19T15:59:17.798025+00:00"
+ },
+ "566b99d7b98360783cd040b4c6d4587ec84bc9a3": {
+  "profile_version": "156a74411f2c",
+  "match_score": 45,
+  "confidence": 0.7,
+  "why": "While the company uses AI agents and automation which aligns with his stack, the role is based in Estonia, violating the US-remote constraint. The position requires moving to a Data Science title which may require more heavy-duty statistical background than the candidate's engineering focus.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Agentic Architecture",
+   "Workflow Automation",
+   "Python"
+  ],
+  "missing_skills": [
+   "Data Science methodologies"
+  ],
+  "resume_suggestions": [
+   "Highlight the 'agentic' nature of past automation projects if targeting AI-heavy roles."
   ],
   "sector": "Enterprise SaaS/DevTools",
   "prefilter": 0.4998,
   "heuristic": false,
-  "scored_at": "2026-12-18T16:52:15.375146+00:00"
+  "scored_at": "2026-12-19T15:59:17.798025+00:00"
+ },
+ "302921ae60e47fc31e295b1f7f29e84f8103170d": {
+  "profile_version": "156a74411f2c",
+  "match_score": 65,
+  "confidence": 0.85,
+  "why": "Fits the compensation band and seniority level, providing a path toward technical strategy. However, the role is heavily weighted toward business-process facilitation rather than the technical engineering/automation building the candidate prefers.",
+  "seniority_fit": "target",
+  "role_family": "Business & Data Analytics",
+  "matched_skills": [
+   "Requirements Gathering",
+   "SQL"
+  ],
+  "missing_skills": [
+   "Strategic Planning"
+  ],
+  "resume_suggestions": [
+   "Highlight instances where you led cross-functional technical teams.",
+   "Emphasize impact on organizational strategy in addition to technical output."
+  ],
+  "sector": "Healthcare",
+  "prefilter": 0.4982,
+  "heuristic": false,
+  "scored_at": "2026-12-19T15:59:17.798025+00:00"
  }
 }
