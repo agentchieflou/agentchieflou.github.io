@@ -1206,28 +1206,6 @@
   "heuristic": false,
   "scored_at": "2026-11-25T20:33:05.299247+00:00"
  },
- "dd236ab0dd2e7a70fd4109a7c0d6006c4acd8811": {
-  "profile_version": "156a74411f2c",
-  "match_score": 45,
-  "confidence": 0.85,
-  "why": "The compensation range is at the floor of the candidate's requirements, and the role lacks the technical depth suitable for someone with agentic architecture experience. It is a step down in technical complexity given the candidate's background in developer tooling.",
-  "seniority_fit": "below",
-  "role_family": "Business & Data Analytics",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Data Modeling"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Highlight financial modeling projects to appeal to the Fintech domain.",
-   "Emphasize data-driven product growth results over pure automation infrastructure."
-  ],
-  "sector": "Fintech",
-  "prefilter": 0.5218,
-  "heuristic": false,
-  "scored_at": "2026-11-27T20:08:10.127882+00:00"
- },
  "249e96a7bf74197529a11e83f82cf4524ea6fb3f": {
   "profile_version": "156a74411f2c",
   "match_score": 88,
@@ -1345,29 +1323,6 @@
   ],
   "sector": "AI/ML Infra",
   "prefilter": 0.5532,
-  "heuristic": false,
-  "scored_at": "2026-12-08T00:40:12.641381+00:00"
- },
- "52c5b49e186a7a22d573c1e9677737876e252971": {
-  "profile_version": "156a74411f2c",
-  "match_score": 88,
-  "confidence": 0.9,
-  "why": "The role perfectly aligns with your experience in building scalable automation and agentic workflows within a business operations context. It is fully remote, fits your seniority band, and utilizes your Python and workflow automation background.",
-  "seniority_fit": "target",
-  "role_family": "Process Optimization & Business Operations",
-  "matched_skills": [
-   "Python",
-   "Workflow Automation",
-   "Agentic Architecture",
-   "REST API Development"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Highlight specific instances of GTM systems integration.",
-   "Explicitly mention your experience managing stakeholder requirements in complex tech environments."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5075,
   "heuristic": false,
   "scored_at": "2026-12-08T00:40:12.641381+00:00"
  },
@@ -1558,29 +1513,6 @@
   ],
   "sector": "Consumer/E-commerce",
   "prefilter": 0.5072,
-  "heuristic": false,
-  "scored_at": "2026-12-11T04:33:51.319078+00:00"
- },
- "94ce83f71b00166a02fa7df2761ec45370f5f0d9": {
-  "profile_version": "156a74411f2c",
-  "match_score": 90,
-  "confidence": 0.9,
-  "why": "Perfectly aligns with the candidate's specialization in agentic architectures and Python-based automation. The remote flexibility and salary range meet all candidate criteria.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Agentic Architecture",
-   "CI/CD Pipelines"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Highlight specific agentic architecture projects.",
-   "Emphasize experience with enterprise AI orchestration."
-  ],
-  "sector": "AI/ML Infra",
-  "prefilter": 0.503,
   "heuristic": false,
   "scored_at": "2026-12-11T04:33:51.319078+00:00"
  },
@@ -1869,30 +1801,6 @@
   "heuristic": false,
   "scored_at": "2026-12-17T17:17:03.808645+00:00"
  },
- "d8f993bb18d82a4c779a029deba9371197b84c43": {
-  "profile_version": "156a74411f2c",
-  "match_score": 20,
-  "confidence": 0.9,
-  "why": "The location is San Francisco, which violates the candidate's hard constraint for fully-remote roles. Compensation is also potentially below the $130k threshold based on the truncated text.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Data Modeling",
-   "Python",
-   "SQL"
-  ],
-  "missing_skills": [
-   "Snowflake"
-  ],
-  "resume_suggestions": [
-   "Ensure current resume highlights remote work capability if previous roles were distributed.",
-   "None; location mismatch is the primary blocker."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5063,
-  "heuristic": false,
-  "scored_at": "2026-12-17T17:17:03.808645+00:00"
- },
  "5ce99aa29836908d97610074bc5572e07ba068c5": {
   "profile_version": "156a74411f2c",
   "match_score": 82,
@@ -2079,54 +1987,6 @@
   "heuristic": false,
   "scored_at": "2026-12-20T16:16:22.991569+00:00"
  },
- "c62f70b9d59b02478f241b5b6a8325c0fd129fdf": {
-  "profile_version": "156a74411f2c",
-  "match_score": 40,
-  "confidence": 0.8,
-  "why": "The job description is extremely vague regarding core responsibilities and compensation, making it a high-risk match. It lacks a clear technical engineering component despite the company's product focus.",
-  "seniority_fit": "out-of-band",
-  "role_family": "Process Optimization & Business Operations",
-  "matched_skills": [
-   "Workflow Automation",
-   "REST API Development"
-  ],
-  "missing_skills": [
-   "Sales Operations experience"
-  ],
-  "resume_suggestions": [
-   "Focus resume on the intersection of technical automation and business strategy to appeal to Operations roles.",
-   "Add measurable impact statements regarding workflow efficiency gains."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5049,
-  "heuristic": false,
-  "scored_at": "2026-12-20T16:16:22.991569+00:00"
- },
- "72753902bc7646062eaff69223f9134a8e61afeb": {
-  "profile_version": "156a74411f2c",
-  "match_score": 35,
-  "confidence": 0.75,
-  "why": "This is a Data Scientist role which deviates from Michael's primary focus on analytics engineering and developer tooling automation. Furthermore, the role is remote from Lithuania, which likely conflicts with US-based compensation requirements.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Workflow Automation"
-  ],
-  "missing_skills": [
-   "Advanced Predictive Modeling",
-   "Machine Learning Engineering"
-  ],
-  "resume_suggestions": [
-   "Highlight any specific projects involving AI agent deployment to match their 'AI agents' focus.",
-   "Ensure you explicitly list 'Data Scientist' as a target if you wish to pivot away from engineering."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.4998,
-  "heuristic": false,
-  "scored_at": "2026-12-20T16:16:22.991569+00:00"
- },
  "23e3e39cd9457462da961bc15e4378e0e1d36981": {
   "profile_version": "156a74411f2c",
   "match_score": 78,
@@ -2242,25 +2102,118 @@
   "heuristic": false,
   "scored_at": "2026-12-21T20:22:30.423539+00:00"
  },
- "f77353c69345c0ab595e840e0f77d2648cda7108": {
+ "f9e93e4223383de6dbd5c7b09e96617f2a1b57a8": {
   "profile_version": "156a74411f2c",
-  "match_score": 30,
-  "confidence": 0.85,
-  "why": "The salary is significantly below your $130,000 threshold ($81.94/hr equates to approx $170k, but the scope of 'Business Data Analyst' is likely a step down from your automation-focused engineering expertise).",
-  "seniority_fit": "below",
-  "role_family": "Business & Data Analytics",
+  "match_score": 85,
+  "confidence": 0.9,
+  "why": "This role aligns perfectly with Michael's background in agentic architectures and workflow optimization within a top-tier product analytics environment. The seniority level is an ideal growth opportunity into a consultative engineering leadership role.",
+  "seniority_fit": "stretch",
+  "role_family": "Solutions & Technical Consulting",
   "matched_skills": [
-   "SQL",
-   "Data Modeling",
-   "Quantitative Analytics"
+   "Python",
+   "REST API Development",
+   "Agentic Architecture"
   ],
   "missing_skills": [],
   "resume_suggestions": [
-   "Focus resume on the engineering-heavy automation aspects of your career to avoid being typecast into lower-level analytics roles."
+   "Highlight specific instances where you used agentic architectures to solve client-facing business problems.",
+   "Emphasize your experience in translating complex technical requirements into user-centric product solutions."
   ],
-  "sector": "Healthcare",
-  "prefilter": 0.5078,
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.5231,
   "heuristic": false,
-  "scored_at": "2026-12-21T20:22:30.423539+00:00"
+  "scored_at": "2026-12-22T18:06:14.458245+00:00"
+ },
+ "2b04b0ed1f0cac9097d9db83736851b3f62fe204": {
+  "profile_version": "156a74411f2c",
+  "match_score": 35,
+  "confidence": 0.9,
+  "why": "While the technical stack and experience match, the stated salary of $200 is a clear violation of the compensation hard constraint.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Data Modeling"
+  ],
+  "missing_skills": [
+   "Snowflake",
+   "Databricks"
+  ],
+  "resume_suggestions": [
+   "Explicitly list your experience managing production ETL pipelines and data architecture."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.5133,
+  "heuristic": false,
+  "scored_at": "2026-12-22T18:06:14.458245+00:00"
+ },
+ "67098b206e94233ef8c1953c4b275a8a85070f98": {
+  "profile_version": "156a74411f2c",
+  "match_score": 70,
+  "confidence": 0.7,
+  "why": "This role leverages Michael's expertise in process optimization and workflow automation within an organization at the center of the data infrastructure space.",
+  "seniority_fit": "stretch",
+  "role_family": "Process Optimization & Business Operations",
+  "matched_skills": [
+   "Workflow Automation",
+   "REST API Development",
+   "CI/CD Pipelines"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Focus your summary on 'operational engineering' to bridge the gap between technical builder and operations manager.",
+   "Highlight your capability to own cross-functional process automation initiatives."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.5049,
+  "heuristic": false,
+  "scored_at": "2026-12-22T18:06:14.458245+00:00"
+ },
+ "e3a0f1cc83743dafc2271f2e92306d62ffc5895d": {
+  "profile_version": "156a74411f2c",
+  "match_score": 88,
+  "confidence": 0.85,
+  "why": "The focus on digital product integrations and requirements gathering aligns closely with Michael's analytical and business-oriented engineering skillset.",
+  "seniority_fit": "target",
+  "role_family": "Business & Data Analytics",
+  "matched_skills": [
+   "Requirements Gathering",
+   "Data Modeling",
+   "Python",
+   "SQL"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Feature your 'Business Analytics' projects more prominently than purely infrastructure projects.",
+   "Include metrics that demonstrate the financial or operational impact of the automated systems you've built."
+  ],
+  "sector": "Other",
+  "prefilter": 0.5008,
+  "heuristic": false,
+  "scored_at": "2026-12-22T18:06:14.458245+00:00"
+ },
+ "566b99d7b98360783cd040b4c6d4587ec84bc9a3": {
+  "profile_version": "156a74411f2c",
+  "match_score": 65,
+  "confidence": 0.75,
+  "why": "This role is a good fit for the candidate's automation and AI focus, but the 'Estonia - Remote' constraint might imply limitations on US compensation compliance.",
+  "seniority_fit": "target",
+  "role_family": "Analytics & Data Engineering",
+  "matched_skills": [
+   "Python",
+   "SQL",
+   "Workflow Automation",
+   "Agentic Architecture"
+  ],
+  "missing_skills": [],
+  "resume_suggestions": [
+   "Highlight your contribution to 'AI-powered' or 'agentic' project successes.",
+   "Focus on the 'quantitative' aspect of your data background to fit the Data Scientist title."
+  ],
+  "sector": "Enterprise SaaS/DevTools",
+  "prefilter": 0.4998,
+  "heuristic": false,
+  "scored_at": "2026-12-22T18:06:14.458245+00:00"
  }
 }
