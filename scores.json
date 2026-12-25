@@ -1450,27 +1450,6 @@
   "heuristic": false,
   "scored_at": "2026-12-10T01:38:39.666406+00:00"
  },
- "ffdc4f1af2765928c63e4ded0d0b958c6a3b70db": {
-  "profile_version": "156a74411f2c",
-  "match_score": 45,
-  "confidence": 0.8,
-  "why": "The role is focused on project management and implementation rather than the engineering and automation focus of the candidate's background. While the experience level aligns, the technical overlap is weak.",
-  "seniority_fit": "target",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [],
-  "missing_skills": [
-   "Project Management",
-   "Consulting"
-  ],
-  "resume_suggestions": [
-   "Highlight client-facing project leadership experience.",
-   "Emphasize cross-functional stakeholder management."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.521,
-  "heuristic": false,
-  "scored_at": "2026-12-11T04:33:51.319078+00:00"
- },
  "7cf99af68ac5d4fb68367636d2eb896cb94e2160": {
   "profile_version": "156a74411f2c",
   "match_score": 45,
@@ -1495,56 +1474,6 @@
   "heuristic": false,
   "scored_at": "2026-12-12T04:24:40.150536+00:00"
  },
- "c07eec329ce67a347aa179f9397b3d4f7af1514f": {
-  "profile_version": "156a74411f2c",
-  "match_score": 75,
-  "confidence": 0.7,
-  "why": "Fivetran's core business of data movement and pipelines directly aligns with the candidate's experience in Python-based orchestration. Missing salary info is a risk, but the technical fit is high.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Workflow Automation",
-   "CI/CD Pipelines",
-   "Data Modeling",
-   "Git"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Explicitly mention experience with dbt or modern data stack tools.",
-   "Highlight contributions to CI/CD pipeline scalability."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5214,
-  "heuristic": false,
-  "scored_at": "2026-12-12T04:24:40.150536+00:00"
- },
- "934026e764cef15616a756318fdbe0dd00582ec2": {
-  "profile_version": "156a74411f2c",
-  "match_score": 80,
-  "confidence": 0.8,
-  "why": "The focus on Risk ML and AI maps well to the candidate's agentic architecture and quantitative background. The seniority level is appropriate for someone with 4+ years of experience.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Quantitative Analytics",
-   "Agentic Architecture"
-  ],
-  "missing_skills": [
-   "Machine Learning (deep production experience)"
-  ],
-  "resume_suggestions": [
-   "Focus on the 'Risk' aspect of your past projects.",
-   "Highlight analytical outcomes derived from Python models."
-  ],
-  "sector": "Fintech",
-  "prefilter": 0.5072,
-  "heuristic": false,
-  "scored_at": "2026-12-12T04:24:40.150536+00:00"
- },
  "11259bf9ab844215a04aef5e131f66a576e8f550": {
   "profile_version": "156a74411f2c",
   "match_score": 65,
@@ -1565,28 +1494,6 @@
   ],
   "sector": "AI/ML Infra",
   "prefilter": 0.5021,
-  "heuristic": false,
-  "scored_at": "2026-12-12T04:24:40.150536+00:00"
- },
- "28ecd301c6f7a2416ab8d2f7f2f934d5cd2a0c86": {
-  "profile_version": "156a74411f2c",
-  "match_score": 40,
-  "confidence": 0.8,
-  "why": "This is a 'Level II' analyst role that likely falls below the candidate's current professional level and seniority expectation of a 'Senior' or 'Lead' role.",
-  "seniority_fit": "below",
-  "role_family": "Process Optimization & Business Operations",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Workflow Automation",
-   "Agentic Architecture"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "N/A - Consider targeting Senior or Lead roles instead."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.4963,
   "heuristic": false,
   "scored_at": "2026-12-12T04:24:40.150536+00:00"
  },
@@ -1871,29 +1778,6 @@
   "heuristic": false,
   "scored_at": "2026-12-21T20:22:30.423539+00:00"
  },
- "d55aa63422c594249d8fe10dc523d0ab779bbd0d": {
-  "profile_version": "156a74411f2c",
-  "match_score": 92,
-  "confidence": 0.9,
-  "why": "This is a direct hit for your experience with scalable pipeline orchestration, data modeling, and workflow automation in an 'AI-ready' context.",
-  "seniority_fit": "target",
-  "role_family": "Analytics & Data Engineering",
-  "matched_skills": [
-   "Python",
-   "SQL",
-   "Workflow Automation",
-   "Data Modeling"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Emphasize the 'governance' aspect of your previous data automation projects to align with their specific need for governed, AI-ready ecosystems.",
-   "Mention your experience with CI/CD pipelines to highlight your ability to ship production-grade infrastructure."
-  ],
-  "sector": "Other",
-  "prefilter": 0.5393,
-  "heuristic": false,
-  "scored_at": "2026-12-21T20:22:30.423539+00:00"
- },
  "7932e525f9bb32460b6ceb08a538c36f444439a8": {
   "profile_version": "156a74411f2c",
   "match_score": 35,
@@ -1955,28 +1839,6 @@
   "resume_suggestions": [],
   "sector": "Fintech",
   "prefilter": 0.5218,
-  "heuristic": false,
-  "scored_at": "2026-12-23T18:02:32.207474+00:00"
- },
- "3b7eac7d60a23e9f5eb40078c1fac8f7d90341e9": {
-  "profile_version": "156a74411f2c",
-  "match_score": 75,
-  "confidence": 0.75,
-  "why": "Strong alignment with the candidate's experience in agentic architectures and workflow optimization at a leading analytics company. It is a good career progression, though the Dubai location requirement is unclear regarding full-remote US eligibility.",
-  "seniority_fit": "target",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [
-   "Python",
-   "Agentic Architecture",
-   "REST API Development"
-  ],
-  "missing_skills": [],
-  "resume_suggestions": [
-   "Explicitly link your agentic architecture projects to product analytics outcomes.",
-   "Highlight experience with technical sales or cross-functional stakeholder collaboration."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5215,
   "heuristic": false,
   "scored_at": "2026-12-23T18:02:32.207474+00:00"
  },
@@ -2161,5 +2023,29 @@
   "prefilter": 0.4994,
   "heuristic": false,
   "scored_at": "2026-12-24T17:52:20.258041+00:00"
+ },
+ "302921ae60e47fc31e295b1f7f29e84f8103170d": {
+  "profile_version": "156a74411f2c",
+  "match_score": 68,
+  "confidence": 0.85,
+  "why": "This is a solid seniority step-up that aligns with your background in bridging business needs and technical solutions, though it is more process-heavy than your current engineering-focused role.",
+  "seniority_fit": "stretch",
+  "role_family": "Business & Data Analytics",
+  "matched_skills": [
+   "Requirements Gathering",
+   "Data Modeling"
+  ],
+  "missing_skills": [
+   "Project Management",
+   "Stakeholder Management"
+  ],
+  "resume_suggestions": [
+   "Highlight instances where you led cross-functional teams to deliver technical solutions.",
+   "Emphasize the strategic impact of your automation projects on organizational workflows."
+  ],
+  "sector": "Healthcare",
+  "prefilter": 0.4982,
+  "heuristic": false,
+  "scored_at": "2026-12-25T17:53:25.690780+00:00"
  }
 }
