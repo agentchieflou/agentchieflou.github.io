@@ -1842,28 +1842,6 @@
   "heuristic": false,
   "scored_at": "2026-12-23T18:02:32.207474+00:00"
  },
- "ecf98a334adb430676d3810b2ba8599db679452c": {
-  "profile_version": "156a74411f2c",
-  "match_score": 30,
-  "confidence": 0.8,
-  "why": "The salary is not specified, failing the hard constraint check for compensation. The role is less technical than Michael's target scope.",
-  "seniority_fit": "target",
-  "role_family": "Process Optimization & Business Operations",
-  "matched_skills": [
-   "Workflow Automation",
-   "REST API Development"
-  ],
-  "missing_skills": [
-   "Operations Management"
-  ],
-  "resume_suggestions": [
-   "Focus on the operational impact of your data automation frameworks."
-  ],
-  "sector": "Enterprise SaaS/DevTools",
-  "prefilter": 0.5049,
-  "heuristic": false,
-  "scored_at": "2026-12-24T17:52:20.258041+00:00"
- },
  "00afb594bed40c61b4d039389b74d21f9ee9a30e": {
   "profile_version": "156a74411f2c",
   "match_score": 80,
@@ -1950,7 +1928,7 @@
   "sector": "Other",
   "prefilter": 0.5075,
   "heuristic": true,
-  "scored_at": "2026-12-28T21:37:50.126306+00:00"
+  "scored_at": "2026-12-29T18:59:07.533644+00:00"
  },
  "a73ea60fab785f53d10f4df2f54aac37fe885719": {
   "profile_version": "156a74411f2c",
@@ -1965,22 +1943,7 @@
   "sector": "Other",
   "prefilter": 0.4992,
   "heuristic": true,
-  "scored_at": "2026-12-28T21:37:50.126306+00:00"
- },
- "7df70b63a27d0c16e6c1de5f57203fe484ae03c0": {
-  "profile_version": "156a74411f2c",
-  "match_score": 73,
-  "confidence": 0.3,
-  "why": "Heuristic score (no GEMINI_API_KEY set): ranked by embedding similarity to your profile.",
-  "seniority_fit": "",
-  "role_family": "Solutions & Technical Consulting",
-  "matched_skills": [],
-  "missing_skills": [],
-  "resume_suggestions": [],
-  "sector": "Other",
-  "prefilter": 0.5219,
-  "heuristic": true,
-  "scored_at": "2026-12-28T21:37:50.126306+00:00"
+  "scored_at": "2026-12-29T18:59:07.533644+00:00"
  },
  "371b7bcb7348053138d321e6100dc3219963ad4b": {
   "profile_version": "156a74411f2c",
@@ -1995,9 +1958,39 @@
   "sector": "Other",
   "prefilter": 0.5216,
   "heuristic": true,
-  "scored_at": "2026-12-28T21:37:50.126306+00:00"
+  "scored_at": "2026-12-29T18:59:07.533644+00:00"
  },
- "566b99d7b98360783cd040b4c6d4587ec84bc9a3": {
+ "036e792b7e672f86946ad960caa254a057c3e306": {
+  "profile_version": "156a74411f2c",
+  "match_score": 77,
+  "confidence": 0.3,
+  "why": "Heuristic score (no GEMINI_API_KEY set): ranked by embedding similarity to your profile.",
+  "seniority_fit": "",
+  "role_family": "Solutions & Technical Consulting",
+  "matched_skills": [],
+  "missing_skills": [],
+  "resume_suggestions": [],
+  "sector": "Other",
+  "prefilter": 0.5507,
+  "heuristic": true,
+  "scored_at": "2026-12-29T18:59:07.533644+00:00"
+ },
+ "22c8e455fd42c4b24e891c4fc7226c2be7def4dc": {
+  "profile_version": "156a74411f2c",
+  "match_score": 73,
+  "confidence": 0.3,
+  "why": "Heuristic score (no GEMINI_API_KEY set): ranked by embedding similarity to your profile.",
+  "seniority_fit": "",
+  "role_family": "Solutions & Technical Consulting",
+  "matched_skills": [],
+  "missing_skills": [],
+  "resume_suggestions": [],
+  "sector": "Other",
+  "prefilter": 0.5219,
+  "heuristic": true,
+  "scored_at": "2026-12-29T18:59:07.533644+00:00"
+ },
+ "72753902bc7646062eaff69223f9134a8e61afeb": {
   "profile_version": "156a74411f2c",
   "match_score": 69,
   "confidence": 0.3,
@@ -2010,6 +2003,6 @@
   "sector": "Other",
   "prefilter": 0.4998,
   "heuristic": true,
-  "scored_at": "2026-12-28T21:37:50.126306+00:00"
+  "scored_at": "2026-12-29T18:59:07.533644+00:00"
  }
 }
